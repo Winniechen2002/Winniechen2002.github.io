@@ -25,7 +25,7 @@ description: "陈枫的游记。悉尼、卧龙岗、堪培拉，还有一起上
     <h3>篇目</h3>
     <ol>
       {% for chapter in entry.chapters %}
-      <li><a href="{{ entry.url | relative_url }}#{{ chapter.id }}"><i>{{ chapter.no }}</i><span>{{ chapter.title | escape }}</span><span aria-hidden="true">↗</span></a></li>
+      <li><a href="{{ entry.url | relative_url }}#{{ chapter.id }}"><i>{{ chapter.ordinal }}</i><span>{{ chapter.title | escape }}</span><span aria-hidden="true">↗</span></a></li>
       {% endfor %}
     </ol>
     {% if entry.pdf %}

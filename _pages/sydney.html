@@ -16,31 +16,31 @@ opening: "我们六个人很早就说好，要一起去悉尼开 NeurIPS。租�
 teaser: "头一把，该接的时候没接住。后一把，该给的时候又忘了给。"
 chapters:
   - id: ch01
-    no: '01'
+    ordinal: '01'
     title: '早到的三个小时'
   - id: ch02
-    no: '02'
+    ordinal: '02'
     title: '被浪冲走的眼镜'
   - id: ch03
-    no: '03'
+    ordinal: '03'
     title: '照片里的那座山'
   - id: ch04
-    no: '04'
+    ordinal: '04'
     title: '我们是来开会的'
   - id: ch05
-    no: '05'
+    ordinal: '05'
     title: '正好有只海鸥'
   - id: ch06
-    no: '06'
+    ordinal: '06'
     title: '又是我们仨'
   - id: ch07
-    no: '07'
+    ordinal: '07'
     title: '你们跟着我走'
   - id: ch08
-    no: '08'
+    ordinal: '08'
     title: '你看起来挺 chill 的'
   - id: ch09
-    no: '09'
+    ordinal: '09'
     title: '又见了一面'
 ---
 <div id="progress" aria-hidden="true"></div>
@@ -51,7 +51,7 @@ chapters:
 <details id="toc"><summary>目录 <span></span></summary>
 <nav aria-label="按篇跳转">
         {% for chapter in page.chapters %}
-        <a href="#{{ chapter.id }}"><i>{{ chapter.no }}</i><span>{{ chapter.title | escape }}</span></a>
+        <a href="#{{ chapter.id }}"><i>{{ chapter.ordinal }}</i><span>{{ chapter.title | escape }}</span></a>
         {% endfor %}
       </nav></details></div>
 </header>
