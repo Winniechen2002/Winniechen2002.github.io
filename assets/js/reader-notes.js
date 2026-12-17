@@ -276,11 +276,16 @@
       // Do not let an in-flight read undo a successful post or like.
       if (busy || stale) { stale = true; return; }
       connection(false);
+      // Before the first results arrive a short guestbook may hit the bottom
+      // of the document. Keep a direct link aligned as the list expands.
+      const alignEnd = !ready && location.hash === '#comments' &&
+        discussion.getBoundingClientRect().top < innerHeight;
       setStats(page);
       if (!ready || notes.length !== allItems.length || notes.some((n,i) => n.id !== allItems[i].id || n.mine !== allItems[i].mine)) {
         notes = allItems;
         ready = true;
         draw();
+        if (alignEnd && !document.activeElement?.closest('form')) discussion.scrollIntoView();
       } else loadOther();
       lastRead = Date.now();
       checkLink();
