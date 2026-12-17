@@ -25,17 +25,24 @@ h1,h2,h3,p,ol {margin: 0}
 .shelf h2 {font: 500 27px/1.35 var(--serif); padding:28px 0 21px}
 .shelf h2 a {display:inline-flex; align-items:center; gap:14px; letter-spacing:.06em}
 .shelf h2 span {font:24px/1 Arial,sans-serif; color:var(--glow)}
-.featured-story {display:grid; grid-template-columns: 56% 1fr; align-items:center; gap:clamp(28px,4vw,54px); padding-bottom:38px; border-bottom:1px solid var(--line)}
+.feature-card {display:grid; grid-template-columns: 56% 1fr; align-items:center; gap:clamp(28px,4vw,54px); padding-bottom:38px; border-bottom:1px solid var(--line)}
 .feature-copy {padding:4px 0}
 .dateline {font: 14px/1.6 var(--sans), "Microsoft YaHei", sans-serif; color:var(--glow); letter-spacing:.065em}
 .dateline span {margin:0 12px; font-family:Georgia,serif}
-.feature-copy h3, .entry-link h2 {font: 500 clamp(27px,3vw,34px)/1.45 var(--serif); margin:10px 0 16px; letter-spacing:.025em; text-wrap:balance}
+.feature-copy h3, .entry-summary h2 {font: 500 clamp(27px,3vw,34px)/1.45 var(--serif); margin:10px 0 16px; letter-spacing:.025em; text-wrap:balance}
 .intro {font:18px/1.92 var(--serif); color:var(--muted); text-wrap:balance; line-break:strict}
-.read-more {display:inline-flex; gap:12px; align-items:center; margin-top:22px; color:var(--glow); font-size:15px; letter-spacing:.07em}
+.feature-card,.entry-summary {position:relative}
+.read-options {display:flex; align-items:center; flex-wrap:wrap; gap:6px 20px; margin-top:22px}
+.read-more,.english-edition {min-height:38px; display:inline-flex; align-items:center}
+.read-more::before {content:""; position:absolute; inset:0}
+#journal .english-edition {position:relative; color:var(--glow); gap:7px; font:16px/1.4 Georgia,serif; text-decoration:underline; text-underline-offset:.3em; text-decoration-color:color-mix(in srgb,currentColor 55%,transparent)}
+#journal .english-edition:hover {text-decoration-color:currentColor}
+.english-edition span {font:15px var(--sans)}
+#journal .read-more {gap:12px; color:var(--glow); font-size:15px; letter-spacing:.07em}
 .read-more span {font:20px/1 Arial, sans-serif}
 .read-more span, .shelf h2 span {transition:transform .2s}
-.shelf h2 a:hover span, .featured-story:hover .read-more span, .entry-link:hover .read-more span {transform:translateX(5px)}
-#journal :is(.shelf h2 a,.entry-link,.featured-story):hover :is(h2,h3),
+.shelf h2 a:hover span, .read-more:hover span {transform:translateX(5px)}
+#journal :is(.entry-summary,.feature-card):has(.read-more:hover) :is(h2,h3),
 #journal .shelf h2 a:hover {color:var(--glow)}
 
 /* Travel archive and deep links to the individual chapters. */
@@ -46,11 +53,11 @@ h1,h2,h3,p,ol {margin: 0}
 .evening {color:var(--rust)}
 .travel-entry {display:grid; grid-template-columns: minmax(0,1.38fr) minmax(280px,1fr); gap:clamp(42px,5.3vw,78px); padding:38px 0 42px}
 .travel-entry + .travel-entry {border-top:1px solid var(--line)}
-.entry-link {display:block; align-self:start}
-.entry-link .dateline {margin-top:22px}
-.entry-link .intro span {display:inline-block}
-.entry-link h2 {margin:5px 0 12px; font-size:clamp(28px,3.2vw,38px)}
-.entry-link .read-more {margin-top:13px}
+.entry-summary {display:block; align-self:start}
+.entry-summary .dateline {margin-top:22px}
+.entry-summary .intro span {display:inline-block}
+.entry-summary h2 {margin:5px 0 12px; font-size:clamp(28px,3.2vw,38px)}
+.entry-summary .read-options {margin-top:13px}
 .chapters h3 {font:500 20px/1.4 var(--serif); letter-spacing:.16em; margin:0 0 12px}
 .chapters ol {padding:0; list-style:none; border-top:1px solid var(--line)}
 .chapters .download {font:14px/1.5 var(--sans), "Microsoft YaHei", sans-serif; gap:9px; border:none; padding-top:6px; color:var(--rust)}
@@ -62,9 +69,9 @@ h1,h2,h3,p,ol {margin: 0}
 #journal .chapters a:hover, #journal .chapters a:hover span:last-child {color:var(--rust)}
 .chapters li a:hover span:first-of-type {text-decoration:underline; text-underline-offset:5px}
 @media (max-width:950px) {
-  .featured-story {grid-template-columns:51% 1fr}
-  .featured-story .intro, .entry-link .intro {font-size:17px}
-  .entry-link .read-more, .feature-copy .read-more {margin-top:14px}
+  .feature-card {grid-template-columns:51% 1fr}
+  .feature-card .intro, .entry-summary .intro {font-size:17px}
+  .entry-summary .read-options, .feature-copy .read-options {margin-top:14px}
   .feature-copy h3 {margin:6px 0 9px}
   .chapters a {min-height:48px; font-size:17px}
   .travel-entry {gap:34px}
@@ -74,12 +81,12 @@ h1,h2,h3,p,ol {margin: 0}
   .journal-heading {padding-bottom:16px}
   .travel .journal-heading h1 {gap:14px}
   .evening {width:75px}
-  .featured-story,.travel-entry {grid-template-columns:1fr}
+  .feature-card,.travel-entry {grid-template-columns:1fr}
   .travel-entry {padding:24px 0 18px; gap:28px}
-  .featured-story {gap:16px; padding-bottom:26px}
+  .feature-card {gap:16px; padding-bottom:26px}
   .shelf h2 {font-size:24px; padding:19px 0 16px}
-  .entry-link .dateline {margin-top:17px}
-  .entry-link h2,.feature-copy h3 {font-size:clamp(25px,7.25vw,31px); margin:6px 0 9px}
+  .entry-summary .dateline {margin-top:17px}
+  .entry-summary h2,.feature-copy h3 {font-size:clamp(25px,7.25vw,31px); margin:6px 0 9px}
   .dateline {font-size:13px}
   .chapters a {min-height:50px}
   .chapters h3 {font-size:19px}

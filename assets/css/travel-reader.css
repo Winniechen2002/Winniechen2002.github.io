@@ -29,6 +29,8 @@ a:hover {text-decoration-color:currentColor}
 .logo {font:18px var(--display); letter-spacing:.13em; color:var(--ink); display:flex; align-items:center; gap:13px; text-decoration:none; white-space:nowrap}
 .logo svg {color:var(--rust); transform:rotate(-20deg)}
 #active {margin-left:auto; color:var(--meta); letter-spacing:.03em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.language-switch {flex:none; padding:10px 0; color:var(--rust); text-decoration:none}
+.language-switch:hover {text-decoration:underline}
 #toc {flex:none}
 summary {display:flex; align-items:center; gap:11px; list-style:none; cursor:pointer; color:var(--rust); letter-spacing:.08em; padding:12px 0}
 summary::-webkit-details-marker {display:none}
@@ -55,7 +57,10 @@ h1 {font:500 clamp(38px,4.55vw,66px)/1.4 var(--display); letter-spacing:.055em; 
 .preface {width:87%; max-width:37em; margin:2.6em auto 0; padding-bottom:2.1em; border-bottom:1px solid var(--line)}
 .preface h2 {display:flex; align-items:center; gap:16px; font:500 28px/1.5 var(--display); letter-spacing:.06em; margin:0 0 .85em}
 .preface h2::before {content:""; width:32px; height:1px; background:var(--clay)}
-.preface p:last-child {margin-bottom:0}
+.translation-note {display:flex; flex-wrap:wrap; align-items:baseline; gap:5px 20px; margin-top:1.75em; font:14px/1.7 var(--ui); color:var(--meta)}
+.translation-note b {color:var(--ink); font-weight:500}
+.translation-note a {white-space:nowrap}
+.translation-note a[lang=en] {font:16px/1.5 Georgia,serif}
 
 .chapter {width:87%; max-width:37em; margin:0 auto 1em; padding:0 0 2.2em; scroll-margin-top:-10px}
 .division {display:flex; align-items:center; gap:26px; padding:2.6em 0 2.1em; border-top:1px solid var(--line)}
@@ -111,6 +116,24 @@ body:has(dialog[open]) {overflow:hidden}
 .bar button {padding:7px 4px; white-space:nowrap; min-height:44px}
 .bar span {font-size:14px; color:#e3d7cb; letter-spacing:.06em}
 #big {width:100%; height:100%; object-fit:contain; min-height:0; cursor:zoom-out}
+/* English edition */
+html[lang=en] {--display: Georgia, "Times New Roman", serif}
+html[lang=en] .logo {letter-spacing:.015em}
+html[lang=en] #toc nav {width:min(385px,92vw)}
+html[lang=en] #toc i {flex:0 0 2em}
+html[lang=en] #toc nav a {gap:9px; padding-block:7px; line-height:1.35}
+html[lang=en] .hero .type {width:88%}
+html[lang=en] .hero::after {background:linear-gradient(2deg,rgba(29,18,10,.85),rgba(29,18,10,.57) 35%,transparent 78%)}
+html[lang=en] h1 {max-width:14em; font-size:clamp(36px,4.35vw,59px); line-height:1.08; letter-spacing:-.025em; text-wrap:balance}
+html[lang=en] .credit {letter-spacing:.025em}
+html[lang=en] .preface h2,html[lang=en] .division h2,html[lang=en] h3 {line-height:1.2; letter-spacing:-.016em; text-wrap:balance}
+html[lang=en] .division h2 {margin:7px 0 10px}
+html[lang=en] .division small,html[lang=en] .region,html[lang=en] .tail h3 {letter-spacing:.025em}
+html[lang=en] p {letter-spacing:normal; line-break:auto; line-height:1.73}
+html[lang=en] .verse {font-family:var(--serif); font-style:italic}
+html[lang=en] .at-gull figcaption {letter-spacing:.035em}
+html[lang=en] .tail .caption {font:italic 19px/1.55 var(--serif)}
+html[lang=en] .memory a {margin-right:.4em}
 @media(max-width:740px) {
   html {scroll-padding-top:72px; scrollbar-gutter:auto}
   .barinner {width:90%; height:55px; gap:12px}
@@ -151,10 +174,31 @@ body:has(dialog[open]) {overflow:hidden}
   footer {width:88%; margin-bottom:36px; font-size:12px; letter-spacing:0}
   .bar {padding:8px 1vw}
   .bar span {font-size:12px; padding:0 6px}
+  .language-switch {font-size:13px}
+  html[lang=en] h1 {font-size:clamp(24px,6vw,37px); max-width:14em}
+  html[lang=en] .hero .type {bottom:7%}
+  html[lang=en] .hero::after {background:linear-gradient(0deg,rgba(26,15,7,.83),rgba(26,15,7,.62) 39%,transparent 78%)}
+  html[lang=en] .preface h2 {margin-bottom:.85em}
+  html[lang=en] #toc nav {width:min(365px,90vw)}
+  html[lang=en] h3 small {gap:9px}
+  html[lang=en] h3 small::after {width:17px}
 }
-@media(max-width:540px) {
+@media(max-width:630px) {
   #active {display:none}
-  #toc {margin-left:auto}
+  .language-switch {margin-left:auto}
+}
+@media(max-width:453px) {
+  html[lang=en] .logo span {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+  html[lang=en] footer span {display:none}
+  html[lang=en] #toc nav {padding-inline:16px}
+  html[lang=en] .translation-note {display:block}
+  html[lang=en] .translation-note > span {display:block; margin-top:6px}
+}
+@media(max-width:375px) {
+  .logo span {position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%)}
+  html[lang=en] .hero .photo {min-height:265px}
+  html[lang=en] .folio {margin-bottom:6px}
+  html[lang=en] h1 {margin-bottom:7px}
 }
 @media(max-width:363px) {
   .barinner {width:92%; gap:8px}
@@ -173,6 +217,7 @@ body:has(dialog[open]) {overflow:hidden}
   .hero {width:100%; print-color-adjust:exact; -webkit-print-color-adjust:exact}
   .hero .photo {height:260px}
   h1 {font-size:33pt}
+  html[lang=en] h1 {font-size:28pt}
   .preface h2,.division,h3 {break-after:avoid}
   .division {padding:5mm 0}
   .division h2 {font-size:25pt}

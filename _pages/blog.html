@@ -12,13 +12,18 @@ description: "陈枫的博客。游记，从悉尼的两把车钥匙写起。"
 </header>
 <section class="shelf" aria-labelledby="travel-shelf">
   <h2 id="travel-shelf"><a href="{{ '/blog/travel/' | relative_url }}">游记 <span aria-hidden="true">→</span></a></h2>
-  <a class="featured-story" href="{{ latest.url | relative_url }}">
+  <div class="feature-card">
     <img src="{{ latest.cover | relative_url }}" alt="{{ latest.cover_alt | escape }}" width="1552" height="920" fetchpriority="high">
     <div class="feature-copy">
       <p class="dateline">{{ latest.series }}<span>·</span>{{ latest.month }}</p>
       <h3>{{ latest.title | escape }}</h3>
       <p class="intro">{{ latest.opening }}</p>
-      <span class="read-more">阅读全文 <span aria-hidden="true">→</span></span>
+      <div class="read-options">
+        <a class="read-more featured-story" href="{{ latest.url | relative_url }}" aria-label="阅读全文《{{ latest.title | escape }}》">阅读全文 <span aria-hidden="true">→</span></a>
+        {% if latest.alternate_url %}
+        <a class="english-edition" lang="en" hreflang="en" href="{{ latest.alternate_url | relative_url }}">Read in English <span aria-hidden="true">↗</span></a>
+        {% endif %}
+      </div>
     </div>
-  </a>
+  </div>
 </section>

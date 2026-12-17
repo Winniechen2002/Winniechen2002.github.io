@@ -8,6 +8,7 @@
   const toc = byId('toc');
   const entries = [...toc.querySelectorAll('nav a')];
   const chapters = entries.map(a => byId(a.hash.slice(1)));
+  const language = document.querySelector('.language-switch');
   const active = byId('active');
   const issue = active.textContent;
   let index = 0;
@@ -68,6 +69,7 @@
     });
     if (n === current) return;
     current = n;
+    if (language) language.hash = n < 0 ? '' : entries[n].hash;
     active.textContent = n < 0 ? issue : entries[n].querySelector('i').textContent + '　' + entries[n].querySelector('span').textContent;
     entries.forEach((entry, i) => {
       if (i === n) entry.setAttribute('aria-current', 'location');

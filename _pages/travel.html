@@ -14,13 +14,18 @@ description: "陈枫的游记。悉尼、卧龙岗、堪培拉，还有一起上
 </header>
 {% for entry in stories %}
 <article class="travel-entry">
-  <a class="entry-link" href="{{ entry.url | relative_url }}">
+  <div class="entry-summary">
     <img src="{{ entry.cover | relative_url }}" alt="{{ entry.cover_alt | escape }}" width="1552" height="920" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
     <p class="dateline">{{ entry.series }}<span>·</span>{{ entry.month }}</p>
     <h2>{{ entry.title | escape }}</h2>
     <p class="intro">{% assign lines = entry.teaser | split: "。" %}{% for line in lines %}{% if line != "" %}<span>{{ line }}。</span>{% endif %}{% endfor %}</p>
-    <span class="read-more">从头读起 <span aria-hidden="true">→</span></span>
-  </a>
+    <div class="read-options">
+      <a class="read-more entry-link" href="{{ entry.url | relative_url }}" aria-label="从头读起《{{ entry.title | escape }}》">从头读起 <span aria-hidden="true">→</span></a>
+      {% if entry.alternate_url %}
+      <a class="english-edition" lang="en" hreflang="en" href="{{ entry.alternate_url | relative_url }}">Read in English <span aria-hidden="true">↗</span></a>
+      {% endif %}
+    </div>
+  </div>
   <nav class="chapters" aria-label="跳读《{{ entry.title | escape }}》">
     <h3>篇目</h3>
     <ol>

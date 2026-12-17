@@ -1,0 +1,828 @@
+---
+layout: journal
+journal: translation
+lang: en
+alternate_lang: zh-CN
+alternate_url: /blog/travel/sydney/
+title: "Winniechen and Friends’ Adventures in Wonder Australia"
+permalink: /blog/travel/sydney/en/
+series: Sydney Stories
+written: "2026-12"
+month: "December 2026"
+author: Chen Feng
+cover: /assets/blog/sydney/gull.jpg
+cover_alt: "A gull flies above Bondi Beach as the last sunlight turns a row of houses gold."
+description: "Six friends head to Sydney for NeurIPS. Two hire cars, two sets of good intentions and a remarkable amount of trouble passing a car key from one hand to another."
+opening: "In theory, I went to Sydney for a conference. But as with so much of what we do in academia, a good deal of it remained theoretical."
+teaser: "The first one slipped through my fingers when I was supposed to take it. The second stayed in my pocket when I was supposed to hand it over."
+chapters:
+  - id: ch01
+    ordinal: '01'
+    title: "Three Hours to Spare"
+  - id: ch02
+    ordinal: '02'
+    title: "The Glasses That Washed Away"
+  - id: ch03
+    ordinal: '03'
+    title: "The Hill in the Photograph"
+  - id: ch04
+    ordinal: '04'
+    title: "We Were Here for a Conference"
+  - id: ch05
+    ordinal: '05'
+    title: "A Seagull Happened By"
+  - id: ch06
+    ordinal: '06'
+    title: "The Three of Us Again"
+  - id: ch07
+    ordinal: '07'
+    title: "Just Follow Me"
+  - id: ch08
+    ordinal: '08'
+    title: "You Seem Pretty Chill"
+  - id: ch09
+    ordinal: '09'
+    title: "We Meet Again"
+---
+<div id="progress" aria-hidden="true"></div>
+<header class="book-bar"><div class="barinner">
+    <nav class="path" aria-label="Breadcrumb"><a href="{{ '/blog/' | relative_url }}">Blog</a><span>/</span><a href="{{ '/blog/travel/' | relative_url }}">Travel</a></nav>
+    <a class="logo" href="#top"><svg viewBox="0 0 42 26" width="38" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round"><path d="M18 9.5H37l3 3.4-4.5 4.6-3.3-3.2-3 3-3-2.9-2.5 2.4H18a9 9 0 1 1 0-7.3Z"/><circle cx="8.3" cy="13.1" r="2.3"/></svg><span>Sydney Stories</span></a>
+    <span id="active" aria-hidden="true">2026 · 12</span>
+    <a class="language-switch" lang="{{ page.alternate_lang }}" hreflang="{{ page.alternate_lang }}" href="{{ page.alternate_url | relative_url }}">中文</a>
+<details id="toc"><summary>Contents <span></span></summary>
+<nav aria-label="Chapters">
+        <a href="#preface"><i>Pref.</i><span>About This Travelogue</span></a>
+        {% for chapter in page.chapters %}
+        <a href="#{{ chapter.id }}"><i>{{ chapter.ordinal }}</i><span>{{ chapter.title | escape }}</span></a>
+        {% endfor %}
+      </nav></details></div>
+</header>
+<main id="read" tabindex="-1"><header class="book-title"><div class="hero"><button class="photo" style="--ratio:1.68696" data-title="A gull at dusk" aria-label="Enlarge photo, A gull at dusk" aria-haspopup="dialog"><img width="1552" height="920" alt="A gull banks across a sliver of sky above the rooftops on the left. Sunset has turned the houses gold, with blue waves and the beach below." fetchpriority="high" src="{{ '/assets/blog/sydney/gull.jpg' | relative_url }}"></button><div class="type"><div class="folio">SYDNEY · DEC 2026</div><h1>{{ page.title | escape }}</h1><div class="credit">{{ page.author }} · Written in December</div></div></div>
+</header>
+
+<section class="preface" id="preface" aria-labelledby="preface-heading">
+  <h2 id="preface-heading">About This Travelogue</h2>
+  <p>{{ page.opening | escape }}</p>
+  <p>When I got home and went through my photos, I found I’d taken lots of pictures of the sea, lots of birds, lots of friends. Hardly any of the conference.</p>
+  <p>So I thought I’d write down what happened over those few days while I could still remember it.</p>
+  <p>As I wrote, I found that some of it was very funny indeed. Other things hadn’t struck me as anything much at the time, yet when I got to them on the page I had to stop and think for a while.</p>
+  <p>We spend most of our time working on things we hope will still matter a few years from now. As for all the little things that happened on this trip, in a few years even we’ll probably have forgotten them. Though, on balance, I think it’s more likely we won’t. At least we won’t forget the car key down the drain, the singing in the middle of the night or the shore we couldn’t swim back to.</p>
+  <p>So I wanted to get them down on paper.</p>
+  <p>And leave a copy for the other five.</p>
+  <p>And one for the AI of the future, so it can see what we humans got up to in what might turn out to be Year One of AGI. Let the big silicon-based models see the spectacularly stupid things a few small carbon-based models can pull off.</p>
+  <div class="translation-note"><a href="{{ page.alternate_url | relative_url }}" lang="zh-CN" hreflang="zh-CN">中文原文 <span aria-hidden="true">↗</span></a><span>With thanks to <b>Astra6.3</b>, our translation tool.</span></div>
+</section>
+
+<article class="chapter ch01" aria-labelledby="label01" id="ch01">
+<div class="division"><span class="division-n">01</span><div><small>Before departure – 5 December</small><h2 id="label01">Three Hours to Spare</h2><div class="region">Shenzhen / Hong Kong / Sydney / Wollongong</div></div></div>
+<div class="opener"><button class="photo" style="--ratio:1.33333" data-title="South of Sydney" aria-label="Enlarge photo, South of Sydney" aria-haspopup="dialog"><img width="1600" height="1200" alt="Out at sea, south of Sydney, a boat leaves two white streaks in its wake." fetchpriority="high" src="{{ '/assets/blog/sydney/botany-bay.jpg' | relative_url }}"></button></div>
+
+<section id="ch01-1"><h3><small aria-hidden="true">Prelude</small>The Visa That Took Its Time</h3>
+<p>The six of us had decided ages ago that we’d go to NeurIPS in Sydney together. I was in charge of hiring the car. Once we got to Australia, I’d be the one driving it, too.</p>
+<p>When we divvied up the jobs, everyone was quite happy to put their faith in me. Australia had yet to weigh in on whether I’d be going.</p>
+<p>I applied for my visa on 7 October. It came through on 20 November.</p>
+<p>Those two sentences sit right next to each other. There were forty-four days between them.</p>
+<p>If someone had told me on 7 October that I’d get my visa on 20 November, I could probably have sat back and waited quite happily. What ate at me was having to wait those forty-four days one day at a time. Every single day I’d think, surely it’s my turn by now.</p>
+<p>At one point I even rang the Australian Embassy to hurry things along. How many days that shaved off the wait is a question for the ages. The extra few hundred yuan on my phone bill that month, on the other hand, I can vouch for.</p>
+<p>Still, we had two weeks to go. I could finally look forward to the trip.</p>
+</section>
+
+<section id="ch01-2"><h3><small aria-hidden="true">I</small>My Missing Chinese Licence</h3>
+<p>Two days before we left, I discovered I’d lost my Chinese driving licence.</p>
+<p>The five people coming with me were Chu Tianzhe, Sun Li, Zhao Yiqun, Duan Haobin and He Lixuan. The six of us were travelling in several batches. Lixuan wouldn’t get to Sydney until 8 December.</p>
+<p>Tianzhe, Sun Li and I were setting off from Shenzhen and taking the same flight. We’d get to Sydney about three hours ahead of Yiqun and Haobin. We had it all worked out. We’d pick up the car, go for a little spin, then drive back to the airport to collect them.</p>
+<p>Of the three of us getting there first, neither Tianzhe nor Sun Li could drive. Neither had a licence.</p>
+<p>I could drive. I even had a licence. I just didn’t know where.</p>
+<p>Losing my licence was certainly eating at me. As for what we’d do with those three hours, Tianzhe and I figured we’d find out when we landed. Sun Li couldn’t wait that long to find out.</p>
+<p>That evening, for Sun Li’s benefit, we lived through our first three hours in Sydney several times over. Could we wait for the next flight and let the others hire the car? Were the three of us going to sit around the airport with our luggage for three hours? Could we go out first and come back for them? How would we get there? What about the luggage?</p>
+<p>Every idea we came up with seemed to merit a serious discussion. By the end of each discussion, we felt like a bunch of idiots.</p>
+<p>After a whole evening of deliberation, we settled on five words.</p>
+<p>We’ll see when we land.</p>
+<p>I got GPT to help me narrow down the car hire companies and wrote down two names, Avis and Budget. I got my digital licence and a translation ready, too. I’d go from counter to counter in Sydney and ask.</p>
+</section>
+
+<section id="ch01-3"><h3><small aria-hidden="true">II</small>Forty Minutes</h3>
+<p>We’d booked a car to take us from my place in Shenzhen to Terminal 1 at Hong Kong airport. The driver said it would take about forty minutes.</p>
+<p>Leave at 4.10 pm, arrive at 4.50. Our flight was at seven. That left us two hours and ten minutes. Plenty of time, whichever way you did the maths.</p>
+<p>We’d left a Friday out of the calculation.</p>
+<p>A little after four that afternoon, traffic was at a standstill in Futian. Shenzhen Bay was just as bad. I can’t remember much of what we said in the car. I do remember being very busy doing two things at once. I kept telling Tianzhe and Sun Li there was no rush, and asking the driver if he could go a little faster.</p>
+<p>At the Shenzhen Bay crossing, the driver scraped the car.</p>
+<p>He was worried we’d miss our flight, so he didn’t stop to sort it out. He got us across the border and hurried on to the airport. I felt awful for him. All we had to do was get out and run for the terminal with our suitcases. He had to drive all the way back with that scrape.</p>
+<p>We made it. We ran into the airport and checked our bags. The minute we handed them over, everything suddenly got a lot easier.</p>
+<p>I do need to put in a word here. If you’re ever flying Cathay Pacific and the beef pie is on the menu, get it. It’s genuinely delicious.</p>
+<p>I fell asleep as soon as I’d eaten. It must have been about midnight when I woke up. I turned my head to look out of the little window. There were so many stars.</p>
+<p>Four ten, four fifty, seven. Even now, as I write this, I can reel off those times in one breath. How long I sat by the window that night looking at the stars, I couldn’t begin to tell you.</p>
+</section>
+
+<section id="ch01-4"><h3><small aria-hidden="true">III</small>Keep Left, Keep Left</h3>
+<p>We got to Sydney, filled in our arrival cards and Tianzhe and Sun Li sailed through. I was picked out at random and taken aside with my bags to wait for a sniffer dog.</p>
+<p>Of course I hadn’t brought anything I shouldn’t have. By the time the three of us were back together, we’d lost the best part of half an hour.</p>
+<p>At last it was time for the thing we’d spent an entire evening discussing back home.</p>
+<p>We went to two counters in all, Avis and Budget. The staff at both told me that day that my digital licence and the translation would do. I’m particularly grateful to the person in charge at Avis at Sydney Airport, who took the time to walk me through it. In the end, we hired a blue Mitsubishi Outlander from Budget.</p>
+<figure class="at-in-the-car" id="first-photo"><div class="images"><button class="photo" style="--ratio:1.57538" data-title="Three in the car" aria-label="Enlarge photo, Three in the car" aria-haspopup="dialog"><img width="1248" height="792" alt="The three of us in the Outlander, Tianzhe leaning forward from the back seat and Sun Li in sunglasses." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/in-the-car.jpg' | relative_url }}"></button></div>
+<figcaption>Tianzhe poking his head through from the back. We’d actually managed to hire a car.</figcaption>
+</figure>
+<p>Until then, I’d only ever driven in mainland China and the US. Here I was, driving from the right-hand seat for the first time in my life, trying to remember to stay on the left side of the road. I drove very slowly. Sun Li, in the passenger seat, was even more nervous than I was. All the way there he kept saying, “Keep left, keep left.”</p>
+<p>Little by little, my hands and feet got the hang of it. We headed towards Little Bay to see the sea.</p>
+<p>I’d been quite adamant that they’d filmed a Bond movie on that stretch of coast. When I checked the photos later, the octagonal stone tower turned out to be at <a href="https://ourstory.randwick.nsw.gov.au/nodes/view/11050" target="_blank" rel="noreferrer noopener">La Perouse</a>. Nearby <a href="https://www.nationalparks.nsw.gov.au/venues/bare-island-fort" target="_blank" rel="noreferrer noopener">Bare Island</a> was in Mission: Impossible 2.</p>
+<p>I’d probably got my films mixed up. I do remember what we said, though.</p>
+<p>“Fuck me, Sydney is gorgeous.”</p>
+<p>The first word that came to mind when I tried to describe the sea was pearls. Then I thought, hang on. The pearls were those tiny flecks of light scattered over the surface. All that clear blue underneath had to be sapphire.</p>
+<p>A boat went by in the distance. It was so small you could barely make it out, but the white line trailing behind it was perfectly clear.</p>
+<p>Funny, we’d just spent a whole night on a plane, yet the minute we got out of the car we were all bursting with energy. I busied myself taking pictures of Tianzhe and Sun Li. I was quite the instructor, telling them exactly where to stand and how to pose for a good shot.</p>
+<figure class="duo at-harbour"><div class="images"><button class="photo" style="--ratio:0.73884" data-title="Looking back by the tower" aria-label="Enlarge photo, Looking back by the tower" aria-haspopup="dialog"><img width="922" height="1248" alt="In a white shirt and black trousers, looking back in front of the octagonal stone tower by the sea." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/watchtower.jpg' | relative_url }}"></button><button class="photo" style="--ratio:0.70459" data-title="A street corner by the port" aria-label="Enlarge photo, A street corner by the port" aria-haspopup="dialog"><img width="879" height="1248" alt="Sunglasses on, hands on hips, at a street corner overlooking the port." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/harbour.jpg' | relative_url }}"></button></div>
+<figcaption>My turn. Sunglasses on, hands on hips.</figcaption>
+</figure>
+<p>By the time we’d had our fill of the seafront, Yiqun and Haobin still hadn’t landed. I suggested we find a shop and get something to eat and drink. By then it would be about time to pick them up.</p>
+</section>
+
+<section id="ch01-5"><h3><small aria-hidden="true">IV</small>The Car Key Down the Drain</h3>
+<p>Finding a shop was easy. Parking went smoothly, too.</p>
+<p>I got out and walked round to the pavement just as Sun Li opened the passenger door to get out. That was when I remembered the key was still in the car.</p>
+<p>“Sun Li, could you pass me the car key?”</p>
+<p>There’s one detail I remember very clearly. My hand had already touched his.</p>
+<p>Did I miss it? Did he lose his grip? I honestly couldn’t tell you. Somehow the key slipped between our hands, straight through the drain at our feet and into a pit more than two metres deep.</p>
+<p>I looked back down the street. That was the only drain on the entire street.</p>
+<p>I’d also parked one of the Outlander’s rear wheels fair and square on the manhole cover.</p>
+<p>It’s funny in the telling. At the time, none of the three of us could raise a smile.</p>
+<p>Was there a spare key? If they had one at the airport, the worst we’d have to do was go and get it and pay whatever they wanted for the one we’d lost.</p>
+<p>Tianzhe and I took turns ringing Budget’s roadside assistance line. We heard nothing back. We had no idea whether anyone was coming, let alone when. The three of us stood guard over the car we’d just hired in the full glare of the Sydney sun for the better part of an hour.</p>
+<p>The first news to reach us was that Yiqun and Haobin had landed.</p>
+<p>We were supposed to pick them up. Instead, fresh through customs, before they’d even left the terminal, they had to go to the car hire counter and explain how their friends had managed to drop the car key down a drain.</p>
+<p>There was no spare at the counter either.</p>
+<p>At this point we decided to put our faith in the almighty Gemini.</p>
+<p>Could we push the car forward a little? The handbrake was on. It wouldn’t budge. Could we get some string and fish the key out?</p>
+<p>Luckily, we were right next to a shopping centre. We’d been planning to go in for something to eat and drink.</p>
+<p>We came out with one hook and three lengths of string.</p>
+<p>We tied the hook to the string and lowered it to the bottom. Pulled it up. Nothing. Tried coming at it from another angle. Pulled it up again. Still nothing.</p>
+<p>All that beauty in Sydney. For the next half hour, the three of us had eyes only for a tiny patch of ground at our feet.</p>
+<p>That morning by the sea we’d loved the sunshine. You couldn’t take a bad photo in it. Now we just wanted somewhere to sit where it couldn’t get at us.</p>
+<p>Tianzhe and I went back to the shopping centre and found two chairs in the food court. Once we sat down, neither of us wanted to move. Sun Li remembered another of Gemini’s suggestions. We could ring the local council and ask them to send someone to lift the cover. He made the call and said he’d wait in the car.</p>
+<p>All three of us were hoping someone would come soon. Tianzhe and I did our hoping in the shopping centre. Sun Li did his alone in a car that had been sitting in the sun for over an hour.</p>
+<p>We’d been sitting there a while when Tianzhe mentioned again that you could actually lift that manhole cover.</p>
+<p>This is a bit embarrassing. Sun Li and Tianzhe had known it all along. To get behind the wheel of this car I’d consulted GPT back in China and Gemini in Australia. And yet it took Tianzhe pointing it out to me over a table in the food court for it to sink in that the cover on a hole is, well, a lid.</p>
+<p>Well, that was easy then. There was only one wheel on the lid. If we couldn’t move the whole car, could we take that one wheel off?</p>
+<p>I got up and headed back. Just then the guy from the council arrived. He’d driven over on his own and brought a crowbar for lifting manhole covers.</p>
+<p>He took a look and said something to the effect that this was about the worst possible scenario he could think of.</p>
+<p>I asked him, what if we took this wheel off?</p>
+<p>He said we’d probably need a jack for that.</p>
+<p>We had a look in the car. Sure enough, there was a jack. The tools for taking off the wheel were there too.</p>
+<p>He jacked the car up, took off the rear wheel, prised the cover open, climbed down and picked up the key.</p>
+<p>The moment we saw him come up with it, all three of us let out a cheer.</p>
+<p>Only then did Sun Li finish passing me the car key.</p>
+<figure class="at-four-of-us"><div class="images"><button class="photo" style="--ratio:1.50336" data-title="Four in the sun" aria-label="Enlarge photo, Four in the sun" aria-haspopup="dialog"><img width="1248" height="830" alt="The three of us in the sunshine with the council worker who’d just retrieved our car key. He’s still holding his blue crowbar." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/four-of-us.jpg' | relative_url }}"></button></div>
+<figcaption>He’s still got the blue crowbar. For this photo, nobody had to tell anybody how to smile.</figcaption>
+</figure>
+<p>The council didn’t charge us a cent. We got out a hundred Australian dollars to thank him properly. He said he couldn’t take it.</p>
+<p>“Tips, tips.”</p>
+<p>As he was leaving, while his window was still down, we tossed the money into his car. He grinned and took it.</p>
+<p>Back behind the wheel of the blue Outlander, I drove to the airport to pick up Yiqun and Haobin. The five of us headed south to Wollongong. We’d booked an Airbnb there for our first night. You could see the lake from inside the house.</p>
+<p>That evening before we left, Sun Li had asked us a question Tianzhe and I had never quite managed to answer.</p>
+<p>What on earth were we going to do with those three hours to spare?</p>
+</section><aside class="tail"><div><h3>One More from the Camera Roll</h3><p>I found another one going through my photos. We were still by the sea, a little while before we went to the shopping centre.</p><p class="caption">I really do know how to pick a spot. Have a look at my feet.</p></div>
+<figure><button class="photo" style="--ratio:0.66667" data-title="Another photo by the sea" aria-label="Enlarge photo, Another photo by the sea" aria-haspopup="dialog"><img width="720" height="1080" alt="A full-length shot on a street corner by the sea. Right beside my white trainers is a storm drain." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/look-down.jpg' | relative_url }}"></button>
+</figure></aside>
+</article>
+
+<article class="chapter ch02" aria-labelledby="label02" id="ch02">
+<div class="division"><span class="division-n">02</span><div><small>6 December</small><h2 id="label02">The Glasses That Washed Away</h2><div class="region">Wollongong / Kiama / Canberra</div></div></div>
+<div class="opener"><button class="photo" style="--ratio:2.73381" data-title="The view from the cliffs" aria-label="Enlarge photo, The view from the cliffs" aria-haspopup="dialog"><img width="1248" height="457" alt="A sandbar, black rock faces and a great expanse of blue sea below a grassy slope." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/headland.jpg' | relative_url }}"></button></div>
+
+<section id="ch02-1"><h3><small aria-hidden="true">I</small>Wollongong at Four in the Morning</h3>
+<p>At four in the morning on 6 December, I woke up.</p>
+<p>A little while later, so did the other four people in the house.</p>
+<p>It was well past nine before I fully understood the connection between these two events.</p>
+<p>The day before, we’d picked up our friends at the airport and driven straight to Wollongong. I’d walked into the house, had a shower and gone straight to bed for a solid four hours. When I opened my eyes it was eight or nine in the evening. The others drove out for groceries and we grilled some steaks together for a simple dinner.</p>
+<p>We could see the lake from the house. After dinner we sat and watched it for a while, then I took Tianzhe and Sun Li out for a drive. It was so late we couldn’t see a thing. By the time we got back it was past ten, maybe past eleven. I went to bed again.</p>
+<p>So it seemed perfectly reasonable that at four in the morning I was lying there tossing and turning, wide awake.</p>
+<p>I looked up the sunrise. Five thirty. An hour and a half to go, just enough time for a nice long soak.</p>
+<p>I went into the bathroom and ran a hot bath. I had a video playing on my phone on Bilibili. Somehow the next thing that came on was a song. I knew it, so I hummed along. Somewhere along the way, I must have graduated from humming to singing.</p>
+<p>I finished my bath, dried my hair and stepped out into the hall. Something was different.</p>
+<p>Every bedroom door that had been wide open a little while ago was now firmly shut.</p>
+<p>It occurred to me that I might have disturbed one or two people. In that case, I might as well go out and watch the sunrise.</p>
+<p>I drove for a bit and found myself pulling into the car park of a nearby McDonald’s.</p>
+<figure class="at-daybreak"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="McDonald’s before dawn" aria-label="Enlarge photo, McDonald’s before dawn" aria-haspopup="dialog"><img width="1248" height="936" alt="A hint of pink on the horizon. The car park in front of McDonald’s is empty and the streetlights are still on." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/daybreak.jpg' | relative_url }}"></button></div>
+<figcaption>I went out to see the sunrise and came back with a photo of McDonald’s.</figcaption>
+</figure>
+<p>I was halfway through my meal when a man who looked like he might be homeless came in and asked me in English if I’d order him some breakfast, too.</p>
+<p>Some experiences I’d had in the US came back to me. I’d only just arrived and didn’t know my way around. I was wary enough that I didn’t even answer him. I sat there sipping my drink and eating my fries and my McChicken.</p>
+<p>That McDonald’s was truly awful.</p>
+<p>Sometimes you have to fly all the way to Australia to appreciate how good you’ve had it at McDonald’s in Hong Kong and mainland China.</p>
+<p>As for the sunrise I’d made a point of getting up early to see, all I remember is that at some point while I was eating, it got light outside.</p>
+<p>I took my time driving back. Funny how the sleepiness I’d searched for in vain in bed at four in the morning came right back after a meal at McDonald’s. I slept for another two hours and then some.</p>
+<p>A little after nine, my friends came to wake me up and, while they were at it, to lodge a very strongly worded complaint.</p>
+<p>That was when I learnt that my little concert in the bathroom had woken up all four of them. I was under strict orders never to do it again. One of them said he’d remember it for the rest of his life, possibly even longer than he’d remember yesterday’s car key down the drain.</p>
+<p>Having filed their complaint, they asked if I wanted breakfast.</p>
+<p>I said I was fine, thanks. I’d been up since four and had already been out for McDonald’s.</p>
+<p>“Unbelievable. You’re not human.”</p>
+</section>
+
+<section id="ch02-2"><h3><small aria-hidden="true">II</small>The Sandbar on the Other Side</h3>
+<p>The plan for the day was simple. Drive down the coast from Wollongong towards Kiama, stop for photos wherever it looked pretty and spend a day the way Australians do on holiday.</p>
+<p>Around ten, we pulled up by our first beach. We were still some way from the town of Kiama.</p>
+<figure class="at-walk"><div class="images"><button class="photo" style="--ratio:1.73021" data-title="A walk by the sea" aria-label="Enlarge photo, A walk by the sea" aria-haspopup="dialog"><img width="1248" height="721" alt="Two people heading down a grassy slope, one behind the other. In the distance a white sandbar reaches out to sea." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/walk.jpg' | relative_url }}"></button></div>
+<figcaption>Where the grass ends, the sea begins.</figcaption>
+</figure>
+<p>From the top of the slope I could see a tongue of white sand curling out from the shore, dividing the water into several shades of blue. Watching Tianzhe and the others walk down ahead of me, I kept thinking that in another few steps they’d be out on that white sand.</p>
+<p>I’d changed into my swimming trunks and had my flip-flops on. I thought I might go in for a swim and see if I could get across to the sandbar.</p>
+<p>Up close, the water in the channel was running awfully fast. I had a good look from my side and decided I was fine where I was.</p>
+<figure class="duo at-hill"><div class="images"><button class="photo" style="--ratio:1.12058" data-title="Camera to camera" aria-label="Enlarge photo, Camera to camera" aria-haspopup="dialog"><img width="1248" height="1114" alt="I’m holding up my camera, the sun shining down just above the lens." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/camera.jpg' | relative_url }}"></button><button class="photo" style="--ratio:0.72656" data-title="Blue sky, green slope" aria-label="Enlarge photo, Blue sky, green slope" aria-haspopup="dialog"><img width="907" height="1248" alt="Standing on the grass under a blue sky in a blue floral shirt and flip-flops." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/hill.jpg' | relative_url }}"></button></div>
+<figcaption>Changed into my trunks, put on my flip-flops and took photos on the grass.</figcaption>
+</figure>
+<figure class="duo at-rocks"><div class="images"><button class="photo" style="--ratio:1.40109" data-title="Three by the sandbar" aria-label="Enlarge photo, Three by the sandbar" aria-haspopup="dialog"><img width="1248" height="891" alt="Three of us by a bench, with only a channel of water between us and the sandbar behind us." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/sandbar.jpg' | relative_url }}"></button><button class="photo" style="--ratio:1.38201" data-title="Surf on the rocks" aria-label="Enlarge photo, Surf on the rocks" aria-haspopup="dialog"><img width="1248" height="903" alt="White surf breaking over black rocks, a small headland jutting into the sea in the distance." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/rocks.jpg' | relative_url }}"></button></div>
+<figcaption>Us on this side. The sandbar on that side.</figcaption>
+</figure>
+<p>Later we went to see a rather interesting hole in the ground. On the way a little train trundled past. We were all delighted for Sun Li. That evening he’d be taking just such a train back to Sydney to check into the hotel he’d booked. The rest of us would be driving from Kiama to Canberra.</p>
+<p>What a lovely way to see a whole coastline like this, sitting on a train. It really was very slow, though.</p>
+</section>
+
+<section id="ch02-3"><h3><small aria-hidden="true">III</small>Come On, Let’s Buy Some Swimming Trunks</h3>
+<p>Once we got into Kiama we went for Italian. Out came these big plates with blue floral borders, pasta buried under prawns and a plate of little dumplings smothered in tomato sauce. Everyone was very happy.</p>
+<figure class="at-lunch"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="Lunch in Kiama" aria-label="Enlarge photo, Lunch in Kiama" aria-haspopup="dialog"><img width="1248" height="936" alt="Italian food on a wooden table, prawns and pasta on a blue-rimmed plate." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/lunch.jpg' | relative_url }}"></button></div>
+<figcaption>Now this was a meal I’d happily come all that way for.</figcaption>
+</figure>
+<p>After lunch we spent a good while wandering around the lighthouse and the blowhole. Somehow we got onto the subject of how anxious we’d all been lately.</p>
+<p>On this trip to NeurIPS, it was so easy for a conversation to drift towards work, then what we’d do next. The further we got, the less sure we felt about any of it. Then you’d look up at the people around you. How did they manage to live in Australia and be so laid-back, so chill?</p>
+<p>Tianzhe in particular seemed to have trouble unwinding. My guess was it had something to do with work.</p>
+<p>We all took turns telling each other to relax a little. We were on holiday, after all. Everyone heartily agreed. Then we checked the itinerary. After this blowhole we had a smaller blowhole to see, followed by several more places we had to get to.</p>
+<p>All of a sudden it struck me as very funny. Here we were, standing right by the sea, still holding a meeting on how exactly we were going to relax.</p>
+<p>We’d had enough to fret about already. Come on, let’s buy some swimming trunks.</p>
+<p>Sun Li and I had both brought ours. We drove back into the centre of town, bought trunks for the people who hadn’t, turned the car round and headed for the nearest beach.</p>
+</section>
+
+<section id="ch02-4"><h3><small aria-hidden="true">IV</small>The Vanishing Glasses</h3>
+<p>Before I went in, I handed Haobin my phone, watch, glasses and shoes, the whole lot, for safekeeping. Yiqun had left everything in the car. Tianzhe took off his watch too and handed it to Haobin along with his phone.</p>
+<p>The three of us waded out. Yiqun went furthest. I was in the middle, with Tianzhe behind me.</p>
+<p>That morning I’d stood on the shore for ages and still hadn’t worked up the nerve to swim across. This time I looked down. The water barely came over my ankles, well short of my calves.</p>
+<p>It felt fantastic when a wave came in and hit you. Once the water ran back out, there we stood, waiting for the next one.</p>
+<p>Nobody was talking about how to relax any more.</p>
+<p>A wave rose in the distance. Yiqun was the first to meet it.</p>
+<p>“That’s a big one!”</p>
+<p>I was facing it head-on. As he called out, I watched it roll towards me from where he was standing. By the time it reached me it was chest-high. A second later my hair, my face, every inch of me was drenched.</p>
+<p>Yiqun told Tianzhe he could dive through a wave. It felt amazing.</p>
+<p>So Tianzhe ducked down and dived through one.</p>
+<p>When he went down, he had a pair of glasses on his face.</p>
+<p>When he came up, he didn’t.</p>
+<p>“Where are my glasses?”</p>
+<p>“I think the wave’s washed my glasses away.”</p>
+<p>Yiqun and I immediately bent down to help him look, right there in the same spot.</p>
+<p>It’s only now, writing “the same spot”, that I see a slight problem. Our feet had barely moved. The seawater around them had been replaced several times over.</p>
+<p>Yesterday, when we lost the car key, at least we knew which hole it was in.</p>
+<p>After a few fruitless minutes, Tianzhe said to leave it. We probably weren’t going to find them. We should get Sun Li to the station.</p>
+<p>The public showers by the beach had only cold water. As it hit me full in the face, I felt a sudden, sharp longing for that tub of hot water in Wollongong at four in the morning.</p>
+<p>I don’t know what went through Tianzhe’s mind when that same jet of cold water hit his head. I was chilled to the bone.</p>
+<p>Once we’d rinsed off, we made another discovery. We’d driven all the way back into town specifically to buy swimming trunks. Between the lot of us, nobody had brought a towel.</p>
+<p>In the end, with a bit of tissue and a tiny cloth normally reserved for washing your face, we got ourselves just dry enough to put our shoes on and take Sun Li to the station.</p>
+</section>
+
+<section id="ch02-5"><h3><small aria-hidden="true">V</small>Tianzhe Picks the Songs, I Sing</h3>
+<p>We dropped Sun Li at the station. The four of us who were left piled back into the blue Outlander and headed for Canberra.</p>
+<p>In fairness to Sun Li, there’s something I should say here.</p>
+<p>Before we came to Australia, he’d worried himself sick over the three hours we’d have in Sydney before Yiqun and Haobin arrived. Tianzhe and I couldn’t see what there was to worry about.</p>
+<p>How much did the remaining four of us like to play things by ear? We booked our hotel for the night of 6 December on the morning of 6 December.</p>
+<p>We’d barely left Kiama and started up the mountain road when we began gaining altitude at an alarming rate. Tight bends, steep climbs, narrow road. That was the day I learnt how wide an Outlander was. It felt as though the left wheels were about to scrape the shoulder and the right ones were brushing the centre line. I glanced in the rear-view mirror. A whole procession of cars had formed behind me.</p>
+<p>Thinking of Sun Li on his little train, trundling along at its own sweet pace, I began to envy him.</p>
+<p>It was very quiet in the car.</p>
+<p>Maybe we were still jet-lagged. Maybe nobody had slept particularly well the night before. I won’t go too deeply into why that might have been.</p>
+<p>At any rate, of the four people in the car, three were asleep. The one who was awake was driving.</p>
+<p>Eventually a tight bend jolted Tianzhe awake in the passenger seat. I’d been keeping this to myself the whole way. At last, somebody to talk to.</p>
+<p>“This road is really hard to drive.”</p>
+<p>Tianzhe peered ahead.</p>
+<p>“Wow. It really is a difficult road.”</p>
+<p>“Mind you, I can’t see it very well.”</p>
+<p>I’d forgotten. Tianzhe’s glasses were still in the sea at Kiama.</p>
+<p>I said, well, let’s put some music on.</p>
+<p>From the passenger seat, Tianzhe was in charge of picking the songs. I was in charge of singing them.</p>
+<p>Of all the people in that car, I was by far the keenest singer. Occasionally somebody else would hum a line or two when a bit they liked came on. Most of the time the only person singing with great feeling from start to finish was me.</p>
+<p>A dozen or so hours earlier, in Wollongong, I’d started singing and every door along the hall had closed. This was much better. All the car doors were closed, too, and everybody was inside.</p>
+<p>We got to Canberra around eight that evening, checked into the hotel we’d booked that morning, showered and went back out in search of food. We found a Japanese izakaya.</p>
+<p>Tianzhe ordered drinks. Everyone had a little except me.</p>
+<p>Later, we talked about the things that weigh on you when you’re young.</p>
+</section>
+</article>
+
+<article class="chapter ch03" aria-labelledby="label03" id="ch03">
+<div class="division"><span class="division-n">03</span><div><small>6 December, evening – 7 December</small><h2 id="label03">The Hill in the Photograph</h2><div class="region">Canberra / On the road back to Sydney</div></div></div>
+<div class="opener"><button class="photo" style="--ratio:1.38201" data-title="Light through the glass roof" aria-label="Enlarge photo, Light through the glass roof" aria-haspopup="dialog"><img width="1248" height="903" alt="Beneath the glass roof of Parliament House, white columns frame Old Parliament House and the hill in the distance." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/skylight.jpg' | relative_url }}"></button></div>
+
+<section id="ch03-1"><h3><small aria-hidden="true">I</small>What We Worry About When We’re Young</h3>
+<p>That morning the four of us had only just got round to booking a hotel for that very night. By evening, freshly showered and sitting in a Japanese izakaya in Canberra, we’d suddenly taken to worrying about the very, very distant future.</p>
+<p>Tianzhe and the others had a drink or two. I was perfectly sober and joined in the worrying anyway.</p>
+<p>That afternoon by the sea in Kiama we’d had a very earnest discussion about how to be a chill person. We’d come up with a good solution. Go for a dip. When we came out, Tianzhe was down one pair of glasses. By evening, every last one of the afternoon’s questions was still with us.</p>
+<p>With AI moving this fast, what would be left in a few years for those of us who do AI research to do?</p>
+<p>How long would we have to wait before we could put down our work and go have a bit of fun without feeling guilty?</p>
+<p>And would we ever meet someone we really, really liked, who happened to like us back, so we could go off and do interesting things together?</p>
+<p>Tianzhe told us what he thought. Yiqun and Haobin had their say too. If you asked me to repeat it all now, I couldn’t tell you who said what. What I do remember is that somewhere in the listening, I found myself with a worry of my own.</p>
+<p>I was a little reluctant to let that evening go.</p>
+<p>It had taken some doing to find a time when we were all free to come this far together. That afternoon we’d had our heads down in the sea looking for Tianzhe’s glasses. By evening we’d crossed several mountains and were sitting round a table listening to him talk about his future.</p>
+<p>I didn’t know if, a few years down the line, we’d still be able to get together like this.</p>
+<p>Writing this, I’m reminded of a poem by Liu Guo, <a href="https://www.gushiwen.cn/GuShiWen_15dd700065.aspx" target="_blank" rel="noreferrer noopener">Tang Duo Ling</a>.</p>
+<p class="verse">“I’d buy sweet osmanthus, and together we’d take our wine aboard. Still, it would never be quite like travelling when we were young.”</p>
+<p>When I get to that word “together”, I find myself thinking that if, years from now, I could get everyone at that table together again, and they were up for another trip, I’d be very happy indeed. Even if it turned out quite different from this one.</p>
+<p>I hope things go smoothly for everyone. I hope all is well.</p>
+</section>
+
+<section id="ch03-2"><h3><small aria-hidden="true">II</small>Turn Around</h3>
+<p>The next day, 7 December, we visited both of Canberra’s Parliament Houses, old and new.</p>
+<p>Outside the new Parliament House, I stood with my back to two rows of flags for this photo.</p>
+<figure class="at-flags"><div class="images"><button class="photo" style="--ratio:1.48837" data-title="Flags and a distant hill" aria-label="Enlarge photo, Flags and a distant hill" aria-haspopup="dialog"><img width="1248" height="839" alt="I’m standing in front of a pool. Two rows of flags recede into the distance, with a white building between them and a hill beyond." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/flags.jpg' | relative_url }}"></button></div>
+<figcaption>The white building behind me is Old Parliament House. Further back, there’s a hill.</figcaption>
+</figure>
+<p>If all you look at in this photo is me, you’re doing Canberra a bit of a disservice.</p>
+<p>Follow the flagpoles on either side into the distance. They draw closer and closer, parting at the very end for a white building. The top of the hill is almost directly above my head. Turn round, take the picture the other way, and suddenly I’ve got an extraordinarily tall flagpole sticking out of my head.</p>
+<figure class="duo at-senate"><div class="images"><button class="photo" style="--ratio:0.79855" data-title="Outside Parliament House" aria-label="Enlarge photo, Outside Parliament House" aria-haspopup="dialog"><img width="997" height="1248" alt="I’m standing on the red path in front of the new Parliament House, beneath white columns and the Australian flag flying high above." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/forecourt.jpg' | relative_url }}"></button><button class="photo" style="--ratio:0.76123" data-title="The Senate" aria-label="Enlarge photo, The Senate" aria-haspopup="dialog"><img width="950" height="1248" alt="Hands on hips in a red shirt, with the red seats of the new Senate chamber behind me." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/senate.jpg' | relative_url }}"></button></div>
+<figcaption>The flag outside. Once we got into the Senate chamber, I realised how well I’d dressed for the occasion.</figcaption>
+</figure>
+<p>We visited both Senate chambers. Both red, but such different reds. In the new building even the carpet has a touch of pink to it. In the old one the red is much deeper. Leather chairs sit up against wooden desks, and the windows are so high you’d have to make quite an effort to catch a glimpse of sky from your seat.</p>
+<p>Looking through the photos, though, I found a rather good place to see the sky.</p>
+<figure class="at-old-senate"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="The old Senate chamber" aria-label="Enlarge photo, The old Senate chamber" aria-haspopup="dialog"><img width="1248" height="936" alt="Deep red leather seats, timber walls and tall windows in Old Parliament House. A row of sky-blue windowpanes is reflected in a desk in the foreground." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/old-senate.jpg' | relative_url }}"></button></div>
+<figcaption>Look down. The windows have landed on the desk.</figcaption>
+</figure>
+</section>
+
+<section id="ch03-3"><h3><small aria-hidden="true">III</small>Borrowing a Little Light</h3>
+<p>We took an awful lot of photos inside the new Parliament House that day.</p>
+<p>Some shots you could only get from across a gallery. You’d stand at one end, your friend with the camera at the other, people passing between you every so often. When I looked at the result, both lamps on the wall behind me were lit, and a little patch of light had landed on me, too.</p>
+<figure class="duo at-look-up"><div class="images"><button class="photo" style="--ratio:1.22929" data-title="Across the gallery" aria-label="Enlarge photo, Across the gallery" aria-haspopup="dialog"><img width="1248" height="1015" alt="Seen from the other side of the gallery, I’m on the right holding the railing. Two round wall lights glow to my left." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/balcony.jpg' | relative_url }}"></button><button class="photo" style="--ratio:0.69810" data-title="Looking up into the light" aria-label="Enlarge photo, Looking up into the light" aria-haspopup="dialog"><img width="871" height="1248" alt="I tilt my head back, sunlight falling across my glasses and face." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/look-up.jpg' | relative_url }}"></button></div>
+<figcaption>One from across the gallery, one looking up from below.</figcaption>
+</figure>
+<p>There’s another where the surroundings are so dark you can barely make anything out. I’m standing right in the middle in a dark coat. Light falls from overhead all the way down to my feet. My two white shoes are positively gleaming.</p>
+<figure class="at-beam"><div class="images"><button class="photo" style="--ratio:1.20918" data-title="A shaft of light" aria-label="Enlarge photo, A shaft of light" aria-haspopup="dialog"><img width="1248" height="1032" alt="A beam of light falls on me in the hall. Behind me are rows of chairs in shadow and a forest scene that fills the wall." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/beam.jpg' | relative_url }}"></button></div>
+<figcaption>A shaft of light.</figcaption>
+</figure>
+<p>If I were picking out a few to keep for later, I’d have a soft spot for these next two.</p>
+<figure class="duo at-friends"><div class="images"><button class="photo" style="--ratio:1.77075" data-title="Two by the red wall" aria-label="Enlarge photo, Two by the red wall" aria-haspopup="dialog"><img width="1248" height="705" alt="A row of chairs stretches along a red wall. The two of us sit close together in the very middle." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/red-wall.jpg' | relative_url }}"></button><button class="photo" style="--ratio:1.37003" data-title="Three in the frame" aria-label="Enlarge photo, Three in the frame" aria-haspopup="dialog"><img width="1248" height="911" alt="Three people by a wooden pillar. Two are standing in front, one sitting behind them, phone in hand." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/friends.jpg' | relative_url }}"></button></div>
+<figcaption>Two people. Three people.</figcaption>
+</figure>
+<p>In the first one there are all those empty chairs on either side, yet the two of them insist on sitting right next to each other. In the second, the two in front are standing very properly. The one behind is sitting with his legs crossed and his phone still in his hand.</p>
+<p>Whenever I count to three, I find myself wanting to count one more.</p>
+<p>The one behind the camera.</p>
+</section>
+
+<section id="ch03-4"><h3><small aria-hidden="true">IV</small>A Little After Four</h3>
+<p>We visited several museums that day. In the afternoon we went to the Australian War Memorial. There were several actual planes inside. One was suspended in midair. I stood under its wing and took a photo looking straight up. Another sat right there in the gallery, its nose stretching from one side to the other.</p>
+<figure class="duo at-hangar"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="A propeller overhead" aria-label="Enlarge photo, A propeller overhead" aria-haspopup="dialog"><img width="1248" height="936" alt="Looking up from beneath the wing at the propeller and wings suspended above the exhibition hall." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/propeller.jpg' | relative_url }}"></button><button class="photo" style="--ratio:1.33333" data-title="Inside the memorial" aria-label="Enlarge photo, Inside the memorial" aria-haspopup="dialog"><img width="1248" height="936" alt="A grey aircraft in the gallery, with two uniforms in a glass case in front of it." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/hangar.jpg' | relative_url }}"></button></div>
+<figcaption>The Australian War Memorial.</figcaption>
+</figure>
+<p>A little after four, we went upstairs and walked straight into a commemorative service.</p>
+<p>At the time I thought we’d happened upon a special anniversary. I looked it up later. Going by the time and place, I think we’d caught the memorial’s <a href="https://www.awm.gov.au/commemoration/last-post-ceremony" target="_blank" rel="noreferrer noopener">Last Post Ceremony</a>. Every afternoon around half past four, people gather in the Commemorative Area to tell the story behind one name on the Roll of Honour. One person a day.</p>
+<p>For some reason, in the middle of the ceremony, Yiqun let out a small laugh.</p>
+<p>Someone next to him turned round at once and gave him a ferocious glare.</p>
+<p>To this day I have no idea what crossed Yiqun’s mind. I did understand that look, though. It was so quiet around us that you could hear even the smallest laugh quite distinctly.</p>
+</section>
+
+<section id="ch03-5"><h3><small aria-hidden="true">V</small>Up on the Hill</h3>
+<p>When we came out of the memorial, there at the far end of the road was that white building again. Behind it you could still see the flagpole. From here, one was superimposed on the other.</p>
+<figure class="at-parade"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="Looking back from the War Memorial" aria-label="Enlarge photo, Looking back from the War Memorial" aria-haspopup="dialog"><img width="1248" height="936" alt="Between two rows of flags a straight red avenue runs from the memorial towards the old and new Parliament Houses across the lake." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/parade.jpg' | relative_url }}"></button></div>
+<figcaption>Looking towards Parliament House from the War Memorial.</figcaption>
+</figure>
+<p>We drove up a nearby hill.</p>
+<p>It was only when we stopped and I looked down that I realised you really should come up here to see Canberra.</p>
+<figure class="at-on-the-hill"><div class="images"><button class="photo" style="--ratio:1.54121" data-title="Canberra from above" aria-label="Enlarge photo, Canberra from above" aria-haspopup="dialog"><img width="1552" height="1007" alt="Below us, the dome of the War Memorial and a red avenue running straight to the lake. On the opposite shore the two Parliament Houses line up, with ranges of hills beyond." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/on-the-hill.jpg' | relative_url }}"></button></div>
+<figcaption>Canberra from above.</figcaption>
+</figure>
+<p>The memorial we’d just walked out of was right at our feet. Follow the red avenue and the road breaks off at the water’s edge. Your eyes keep going, though, across the lake, through the white building of Old Parliament House and all the way up to the roof of the new one, until you find a flag so small you can barely see it.</p>
+<p>The lake runs across that <a href="https://www.nca.gov.au/planning/heritage/heritage-management-plans/parliament-house-vista-heritage-management" target="_blank" rel="noreferrer noopener">central axis</a>, drawing a cross.</p>
+<p>Even down at street level I’d been struck by how much thought had gone into the place. Which way the streets ran, where the buildings stood, even what you’d see if you stood in a doorway and looked across to the other side. Someone seemed to have worked it all out for you. Up on the hill, I realised they’d factored in the hill as well.</p>
+<p>Pull up that photo from the morning again. Here’s my favourite part.</p>
+<p>In the morning, this hill was behind me.</p>
+<p>By afternoon, we’d walked into the photograph and turned round to look for my morning self.</p>
+</section>
+
+<section id="ch03-6"><h3><small aria-hidden="true">VI</small>The “I’m Fine” Trilogy</h3>
+<p>On the drive back to Sydney from Canberra, Tianzhe was picking the songs again.</p>
+<p>Tianzhe was doing an internship in Singapore. He said that ever since he’d gone there he’d had Stefanie Sun songs running through his head.</p>
+<p>Which brings us, inevitably, to what I like to call Stefanie Sun’s “I’m Fine” trilogy.</p>
+<p>“I’m Not Sad”, “I’m Beginning to Understand”, “What I Miss”.</p>
+<p>Just say those three titles in a row and listen to how hard you’re trying to put on a brave face. You’ve said you’re not sad. You’re even beginning to understand. By song three, you still can’t help going into some detail about what, exactly, you miss.</p>
+<p>As usual, I did most of the singing. Every now and then someone beside me would join in for a line or two. A little while later I’d be singing on my own again.</p>
+<p>All those things we’d talked round and round at the izakaya the night before, the things that weigh on you when you’re young, Stefanie Sun had sung about long ago.</p>
+<p>When we got to “What I Miss”, I thought of my own little worry. When would we all get to take another trip together?</p>
+<p>Come to think of it, I do get ahead of myself.</p>
+<p>We hadn’t even finished this one. The car was still on its way to Sydney. Tianzhe was still picking songs for me.</p>
+</section>
+</article>
+
+<article class="chapter ch04" aria-labelledby="label04" id="ch04">
+<div class="division"><span class="division-n">04</span><div><small>7 December, evening – 8 December</small><h2 id="label04">We Were Here for a Conference</h2><div class="region">Kirribilli / Sydney / NeurIPS</div></div></div>
+<div class="opener"><button class="photo" style="--ratio:1.93939" data-title="The north shore of Sydney Harbour" aria-label="Enlarge photo, The north shore of Sydney Harbour" aria-haspopup="dialog"><img width="1248" height="644" alt="Looking across the harbour from the north shore. The bridge reaches out from the right, with the Opera House and the city in the distance." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/north-shore.jpg' | relative_url }}"></button></div>
+
+<section id="ch04-1"><h3><small aria-hidden="true">I</small>Upstairs, Downstairs</h3>
+<p>Three hours from Canberra back to Sydney. A smooth drive all the way.</p>
+<p>Before coming to Australia, we’d devoted an entire evening to discussing what to do with the three hours we’d have to spare after landing. On the way from Canberra to Sydney, the very same stretch of time went by with Tianzhe picking a few songs and me singing them.</p>
+<p>On the evening of 7 December we moved into the Airbnb we’d booked together in Kirribilli, just north of the Sydney Harbour Bridge.</p>
+<p>Tianzhe and I were upstairs. Downstairs were Yiqun, Haobin and Lixuan.</p>
+<p>To be precise, on the night of the seventh there were only Yiqun and Haobin downstairs.</p>
+<p>Lixuan had meant to get to Sydney on the sixth. He’d just joined Kimi and had to push his trip back two days. There was a spot waiting for him downstairs. He himself was due the next day.</p>
+<p>After dinner that night we went our separate ways, upstairs and downstairs, and went to bed.</p>
+</section>
+
+<section id="ch04-2"><h3><small aria-hidden="true">II</small>While They Were Still Asleep</h3>
+<p>On the morning of the eighth, I was awake early again. Sometime after five, or six. It might even have been seven. My body clock was still out of sync. Anyway, the other three, upstairs and down, were fast asleep.</p>
+<p>Two days earlier in Wollongong I’d also woken up quite early. According to subsequent reports, it hadn’t taken the others long to follow suit.</p>
+<p>This time I slipped quietly out of the house on my own.</p>
+<p>Kirribilli is beautiful. I walked down under the Harbour Bridge. From a stone pylon on my right the bridge stretched all the way to the opposite shore. Across the water, buildings stood shoulder to shoulder, a big white ship moored at their feet. Closer to home, two buses were parked in the shade of the trees.</p>
+<figure class="at-under-the-bridge"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="Clear skies under the bridge" aria-label="Enlarge photo, Clear skies under the bridge" aria-haspopup="dialog"><img width="1248" height="936" alt="Looking towards the city from under the bridge in Kirribilli. Buses are parked below the pylon. A large white ship sits across the harbour." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/under-the-bridge.jpg' | relative_url }}"></button></div>
+<figcaption>Clear skies under the bridge. While they were still asleep.</figcaption>
+</figure>
+<p>I had a very quiet morning in Sydney. I imagine my housemates did, too.</p>
+</section>
+
+<section id="ch04-3"><h3><small aria-hidden="true">III</small>A Mug</h3>
+<p>At this point I went back to have a look at the very first sentence of the first chapter.</p>
+<p>“The six of us had decided ages ago that we’d go to NeurIPS in Sydney together.”</p>
+<p>Oh, right. We were here for a conference.</p>
+<p>In the few days I’d been in Australia, I’d watched a council worker take a wheel off our hire car in Sydney. In Wollongong I’d got up at four in the morning to sing. In Kiama, Yiqun and I had bent double in the sea looking for Tianzhe’s glasses. Then we’d taken a detour through Canberra to visit two Parliament Houses.</p>
+<p>On 8 December, we finally got round to NeurIPS.</p>
+<p>We went to the venue, picked up our badges, got a mug each and had a wander round the main conference.</p>
+<figure class="at-poster"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="The poster hall" aria-label="Enlarge photo, The poster hall" aria-haspopup="dialog"><img width="1248" height="936" alt="In the poster hall, one attendee points to a board while explaining something to another." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/poster.jpg' | relative_url }}"></button></div>
+<figcaption>The poster hall at NeurIPS.</figcaption>
+</figure>
+<p>To be honest, I found the main conference pretty boring.</p>
+<p>When I wrote about the car key, I could remember exactly how many lengths of string we’d bought. Now that I’d got to the very thing we’d come to Sydney to do, I sat here thinking for ages, and the first thing that came to mind was that mug.</p>
+</section>
+
+<section id="ch04-4"><h3><small aria-hidden="true">IV</small>Over Eight Hundred Australian Dollars</h3>
+<p>If you’d asked Tianzhe that day what business he had in Sydney, though, he’d have had at least one other item on the agenda besides the conference.</p>
+<p>A new pair of glasses.</p>
+<p>Ever since he’d lost his glasses in Kiama on the sixth, Tianzhe had been keen to get a new pair as soon as possible. On the seventh we were in Canberra and had to leave for Sydney that evening. He’d looked all over town and couldn’t find an optician who could have them ready that day.</p>
+<p>On the eighth, I drove him to the optician’s, dropped him off and drove back to the conference.</p>
+<p>There are two sums of money from that day I remember particularly well.</p>
+<p>One was what I paid to park at the conference. Twenty Australian dollars for a single hour. I already thought that was steep.</p>
+<p>The other was the price of Tianzhe’s glasses. He’d finally got a pair made in Sydney.</p>
+<p>Over eight hundred Australian dollars.</p>
+<p>I thought of that mountain road from Kiama to Canberra. Tianzhe had been sleeping soundly until a sharp bend jolted him awake. When I complained about the road, he’d taken a good, earnest look ahead before adding, “Mind you, I can’t see it very well.”</p>
+<p>The person on the beach who’d told everyone to stop worrying and go for a nice relaxing dip was me.</p>
+<p>That little bit of relaxation cost Tianzhe over eight hundred Australian dollars.</p>
+</section>
+
+<section id="ch04-5"><h3><small aria-hidden="true">V</small>Dinner at Darling Harbour</h3>
+<p>Professor Yi Ma had offered to take us all out to dinner that evening.</p>
+<p>He’s Tianzhe’s adviser and mine. Quite a crowd had been invited. There were the students from our lab who’d come to Sydney for the conference, plus students from Yiqun’s and Sun Li’s labs. Back home you’d have to go through several research groups to name us all. In Sydney it took one dinner invitation.</p>
+<p>The restaurant was right on the water at Darling Harbour. Lixuan had arrived, too. Two days late and just in time for dinner.</p>
+<p>The one person we waited and waited for at the restaurant, to no avail, was our host, Professor Ma.</p>
+<p>He’d spent the afternoon online listening to students give their class presentations, with feedback and marks to give each one afterwards. The presentations must have run so late that in the end he just couldn’t make it. As we put it, Professor Ma had stood us up.</p>
+<p>We had dinner by the water with the other professors and students who’d made it. It was actually pretty good.</p>
+<p>After dinner we went back to Sydney Airport and returned the blue Outlander.</p>
+<p>Along with the key we’d fished out of the drain.</p>
+<p>On day one, Yiqun and Haobin had barely stepped off the plane before they were off to the counter to ask about a spare key for us. Three days later, Haobin really did come back from the airport with a new key.</p>
+<p>He’d hired a <a href="https://www.toyota.com.au/prado" target="_blank" rel="noreferrer noopener">Toyota Prado</a>, the one we call the Badao back in China.</p>
+<p>With the switch made, we drove back to Kirribilli. Last night there’d been two people downstairs. Tonight Lixuan moved in, too.</p>
+<p>Looking back at that opening line, I’d now accounted for “Sydney” and “NeurIPS”.</p>
+<p>It took until this dinner to get “the six of us” all in the same place.</p>
+</section>
+</article>
+
+<article class="chapter ch05" aria-labelledby="label05" id="ch05">
+<div class="division"><span class="division-n">05</span><div><small>9 December</small><h2 id="label05">A Seagull Happened By</h2><div class="region">The zoo / Sydney Opera House / Bondi Beach</div></div></div>
+<div class="opener"><button class="photo" style="--ratio:1.56452" data-title="Dusk at Bondi" aria-label="Enlarge photo, Dusk at Bondi" aria-haspopup="dialog"><img width="1248" height="798" alt="The sunlight is slipping off the headland on the right. A few people are walking on the sand, others sitting and looking out to sea." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/bondi.jpg' | relative_url }}"></button></div>
+
+<section id="ch05-1"><h3><small aria-hidden="true">I</small>A Photo of Me and a Koala</h3>
+<p>On 9 December we went to the zoo.</p>
+<p>Of all the animals I photographed that day, though, my favourite turned up hours after we’d left the zoo, just after dinner.</p>
+<p>We had breakfast in Kirribilli. It’s such a lovely neighbourhood that by the time we set off, a fair bit of the morning had gone. Lixuan went to the conference to give his talk. Tianzhe, Yiqun, Haobin and I went to see kangaroos and koalas and caught a seal show as well.</p>
+<p>A few days earlier in Kiama, we’d had that very serious discussion about how a person was supposed to relax. I feel it’s important that you see this kangaroo.</p>
+<figure class="duo at-penguins"><div class="images"><button class="photo" style="--ratio:1.33678" data-title="A kangaroo on its lunch break" aria-label="Enlarge photo, A kangaroo on its lunch break" aria-haspopup="dialog"><img width="1248" height="934" alt="In the shade of a tree, a kangaroo lies on its side in the sand, hind legs stretched straight out, its tail curling round in front." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/kangaroo.jpg' | relative_url }}"></button><button class="photo" style="--ratio:0.75000" data-title="Two penguins by the water" aria-label="Enlarge photo, Two penguins by the water" aria-haspopup="dialog"><img width="936" height="1248" alt="Two little penguins by a pool, one beside a hut and the other right at the water’s edge." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/penguins.jpg' | relative_url }}"></button></div>
+<figcaption>The kangaroo’s already lying down. These two next door are still on their feet.</figcaption>
+</figure>
+<p>The koala had the right idea, too. Give it the thinnest fork in a tree to hang on to and it could sleep. One paw hooked high overhead, head bowed, face tucked neatly into its own chest.</p>
+<p>We had a photo taken together.</p>
+<figure class="duo at-koala"><div class="images"><button class="photo" style="--ratio:0.99512" data-title="In the shade with a koala" aria-label="Enlarge photo, In the shade with a koala" aria-haspopup="dialog"><img width="1242" height="1248" alt="I’m in a blue floral shirt under a tree. A koala is tucked away among the leaves in the top left corner." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/together.jpg' | relative_url }}"></button><button class="photo" style="--ratio:1.33333" data-title="The koala’s solo portrait" aria-label="Enlarge photo, The koala’s solo portrait" aria-haspopup="dialog"><img width="1248" height="936" alt="A koala curled into the fork of a tree among the leaves, one paw resting high on a branch." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/koala.jpg' | relative_url }}"></button></div>
+<figcaption>In the photo of the two of us, the koala is in the top left corner. In case you can’t find it, that’s its solo portrait on the right.</figcaption>
+</figure>
+<p>The four of us had a lovely time wandering about. Finish looking at one animal, look up for the next. Flick through my camera roll and there’s a lizard, then a turtle, then all of a sudden there’s the Sydney Opera House.</p>
+<figure class="at-across"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="The Opera House from the zoo" aria-label="Enlarge photo, The Opera House from the zoo" aria-haspopup="dialog"><img width="1248" height="936" alt="Across the harbour, a large cruise ship sits behind the white Opera House. Treetops fill the foreground." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/across.jpg' | relative_url }}"></button></div>
+<figcaption>Took this one at the zoo, too.</figcaption>
+</figure>
+<p>From here the Opera House was a little huddle of white roofs at the water’s edge. A huge cruise ship was moored behind it and looked grander still.</p>
+<p>A few hours later we were standing right under that little patch of white.</p>
+</section>
+
+<section id="ch05-2"><h3><small aria-hidden="true">II</small>Under the White Sails</h3>
+<p>First, a quick stop at the conference.</p>
+<p>Tianzhe was going to a dinner hosted by Reflection AI that evening. We dropped him back at the venue, and Yiqun, Haobin and I picked up Sun Li.</p>
+<p>Four of us left the house. One stop at the conference. Still four of us.</p>
+<p>It was only when I got to the Opera House that I realised how far back you had to tilt your head to see the tips of those white sails. From across the water you could take them all in at a glance.</p>
+<figure class="duo at-tiles"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="At the foot of the Opera House" aria-label="Enlarge photo, At the foot of the Opera House" aria-haspopup="dialog"><img width="1248" height="936" alt="From the waterfront path, the roofs of the Opera House fan out above the tiny figures by the railing." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/opera.jpg' | relative_url }}"></button><button class="photo" style="--ratio:1.49231" data-title="White sails, blue sky" aria-label="Enlarge photo, White sails, blue sky" aria-haspopup="dialog"><img width="1248" height="836" alt="Looking up, you can see a grid of little squares on the curving white roofs and blue sky in the gaps between them." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/tiles.jpg' | relative_url }}"></button></div>
+<figcaption>White sails and blue sky. It’s only up close that you can make out the tiny individual tiles on the sails.</figcaption>
+</figure>
+<p>There’s one photo of me at the foot of the Opera House where you can’t see so much as a sliver of the Opera House.</p>
+<figure class="at-bridge"><div class="images"><button class="photo" style="--ratio:0.92676" data-title="In front of the Harbour Bridge" aria-label="Enlarge photo, In front of the Harbour Bridge" aria-haspopup="dialog"><img width="1157" height="1248" alt="I’m sitting on a bench outside the Opera House in my blue floral shirt. Behind me, a ferry is passing under the Harbour Bridge." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/bridge.jpg' | relative_url }}"></button></div>
+<figcaption>In front of the Harbour Bridge.</figcaption>
+</figure>
+<p>I sat down on that bench and there was just enough room behind me for the entire Harbour Bridge.</p>
+<p>Directly across the water in this photo is where I’d sneaked out early yesterday morning, while Tianzhe and the others were asleep, to take “Clear skies under the bridge”. Yesterday, standing under the bridge, I couldn’t keep it from spilling out of the frame. Today I’d finally taken a big enough step back to fit it all in.</p>
+</section>
+
+<section id="ch05-3"><h3><small aria-hidden="true">III</small>The Disappearing Professor Ma</h3>
+<p>Somewhere along the way, Sun Li’s adviser called him away to dinner.</p>
+<p>There’s something about that dinner that still amazes me.</p>
+<p>The night before, Professor Yi Ma had invited us out. Tianzhe and I, both his students, had sat in that restaurant at Darling Harbour waiting for him for ages. He was tied up with class presentations and never made it.</p>
+<p>The very next day, Sun Li went out to dinner with his own adviser. Sitting directly across from him was the man who supervises Tianzhe and me.</p>
+<p>Professor Yi Ma.</p>
+<p>Tianzhe and I came all the way to Sydney for a conference and went the entire trip without once laying eyes on Professor Ma. Sun Li got to have dinner with him, face to face.</p>
+<p>In other words, that afternoon one of Professor Ma’s students had driven another of Professor Ma’s students back to the conference and picked up the person who’d be having dinner with Professor Ma.</p>
+</section>
+
+<section id="ch05-4"><h3><small aria-hidden="true">IV</small>A Seagull Happened By</h3>
+<p>Once Sun Li left, it was back to Yiqun, Haobin and me.</p>
+<p>Tianzhe had his dinner. Sun Li had his. The three of us hadn’t even worked out which way to walk next.</p>
+<p>I said, “How about we go and have a look at Bondi?”</p>
+<p>So we drove to Bondi Beach. We found a place called <a href="https://macelleriabondi.com.au/" target="_blank" rel="noreferrer noopener">Macelleria</a> by the water and had a very satisfying dinner. Afterwards, with nothing much to do, we took a walk along the beach.</p>
+<p>This time none of the three of us went in.</p>
+<figure class="duo at-shore"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="Two gulls on the sand" aria-label="Enlarge photo, Two gulls on the sand" aria-haspopup="dialog"><img width="1248" height="936" alt="Two gulls walk one behind the other on the beach, waves rolling in behind them." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/two-gulls.jpg' | relative_url }}"></button><button class="photo" style="--ratio:1.33333" data-title="The Bondi shoreline" aria-label="Enlarge photo, The Bondi shoreline" aria-haspopup="dialog"><img width="1248" height="936" alt="Looking towards the headland from the sand at Bondi. A wide stretch of pale pink sky hangs above the houses along the shore." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/shore.jpg' | relative_url }}"></button></div>
+<figcaption>We walked along the shore. So did the seagulls.</figcaption>
+</figure>
+<p>What I was trying to photograph was the sea, and the houses on the far side of it.</p>
+<p>The houses stood side by side along the coast, right up to the rocks. The sun was nearly gone. A few walls were still catching the very last of it and shone brilliantly. Below them the water was already a deep, deep blue.</p>
+<p>I had the camera pointed that way when a bird flew into the frame.</p>
+<figure class="at-gull"><div class="images"><button class="photo" style="--ratio:1.68696" data-title="A gull at dusk" aria-label="Enlarge photo, A gull at dusk" aria-haspopup="dialog"><img width="1552" height="920" alt="A gull banks across a sliver of sky above the rooftops on the left. Sunset has turned the houses gold, with blue waves and the beach below." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/gull.jpg' | relative_url }}"></button></div>
+<figcaption>A gull at dusk.</figcaption>
+</figure>
+<p>A seagull, I think.</p>
+<p>I particularly like the spot it flew into. Its left wing dips a little lower, so close to the roof it almost touches. Almost. There’s just enough space between them to see the sky.</p>
+<p>Cover the bird with your finger and the sea is still the same sea. The houses are still lovely. Take your finger away and I think, ah, yes. That’s the one.</p>
+<p>On our first day in Sydney I’d been down by the sea instructing Tianzhe and Sun Li where to stand, where to look and how to pose for a good picture. With this seagull, I didn’t even get a chance to say hello.</p>
+</section>
+
+<section id="ch05-5"><h3><small aria-hidden="true">V</small>The Opera House Again</h3>
+<p>That night we drove back from Bondi to Kirribilli.</p>
+<p>A few of my night shots that day are very dark indeed. Sky and water have almost merged. Only a row of lit windows tells you where the sky ends and the sea begins.</p>
+<figure class="duo at-night"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="Sydney across the harbour" aria-label="Enlarge photo, Sydney across the harbour" aria-haspopup="dialog"><img width="1248" height="936" alt="The Opera House on the left, the lights of the city clustered to the right. Only a few faint reflections show on the water." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/city.jpg' | relative_url }}"></button><button class="photo" style="--ratio:1.43131" data-title="Harbour lights" aria-label="Enlarge photo, Harbour lights" aria-haspopup="dialog"><img width="1248" height="872" alt="I’m standing on the north shore with the lit-up Harbour Bridge and Sydney skyline behind me." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/night.jpg' | relative_url }}"></button></div>
+<figcaption>Back in Kirribilli.</figcaption>
+</figure>
+<p>Across the water, there was the Opera House again.</p>
+<p>From the zoo I’d seen it over the treetops with a great cruise ship alongside. In the afternoon I’d stood underneath it and looked up at the individual tiles. Now, back on this side of the harbour at night, the tiles had vanished again. All that was left of those roofs was a few bright edges.</p>
+<figure class="at-boat"><div class="images"><button class="photo" style="--ratio:1.93275" data-title="The Opera House and a passing boat" aria-label="Enlarge photo, The Opera House and a passing boat" aria-haspopup="dialog"><img width="1248" height="646" alt="A white boat crosses the black water at the bottom right. In the distance, lights pick out the edges of the Opera House roofs." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/boat.jpg' | relative_url }}"></button></div>
+<figcaption>The Opera House and a passing boat.</figcaption>
+</figure>
+<p>I like this one a lot, too. The hull of that boat in the bottom right came out a little blurry. If I’d waited for it to pass, I’d probably have had a nice clean stretch of water below the Opera House.</p>
+<p>But I couldn’t quite bring myself to lose the boat.</p>
+<p>At dusk I went to photograph the sea and a bird flew in. At night I went to photograph the Opera House and a boat sailed in.</p>
+<p>Both my favourite photos that day had something extra in them I’d had no intention of photographing.</p>
+</section>
+</article>
+
+<article class="chapter ch06" aria-labelledby="label06" id="ch06">
+<div class="division"><span class="division-n">06</span><div><small>10 December</small><h2 id="label06">The Three of Us Again</h2><div class="region">Kirribilli / Manly</div></div></div>
+
+<section id="ch06-1"><h3><small aria-hidden="true">I</small>After Breakfast</h3>
+<p>The night we got back from Bondi, we finished taking photos, went home and went to bed. When I opened my eyes it was 10 December.</p>
+<p>Breakfast was somewhere around Kirribilli again.</p>
+<p>I’ve written about all these days in Australia, and the only breakfast I seem to have given any serious attention to is that dreadful McDonald’s in Wollongong. That’s a bit unfair to the cafés of Kirribilli.</p>
+<p>I actually love breakfast in Australian cafés. We had several very good ones near the house. Sun Li was a fan, too. He was staying somewhere else and we each went our own way for breakfast, but on this point we were very much in agreement.</p>
+<p>After breakfast I drove Lixuan, Yiqun and Haobin to the conference. Yiqun and Haobin were presenting their posters that day. Lixuan had only just given his talk yesterday and wanted to go back for more.</p>
+<p>Of the six of us, Lixuan genuinely likes conferences.</p>
+<p>Once I’d dropped those three off, there were exactly three of us heading to Manly.</p>
+<p>Me, Sun Li and Tianzhe.</p>
+<p class="memory"><a href="#first-photo">Back to our photo on day one ↗</a> We still had the key then, and Tianzhe was still wearing his original glasses.</p>
+<p>The same three who’d set out from Shenzhen, got stuck in traffic on the way to Hong Kong airport and ended up standing watch over a drain in Sydney, waiting for a key.</p>
+<p>Sun Li had booked a hotel near Manly for the night. We took him to check in. Tianzhe and I went for a wander, found a nice café down by the harbour and rang him to come and join us.</p>
+</section>
+
+<section id="ch06-2"><h3><small aria-hidden="true">II</small>Three Little Red Boats</h3>
+<p>We ordered oysters for afternoon tea. Tianzhe and Sun Li split them. I don’t eat seafood, so I had some chips and a bit of pork chop.</p>
+<p>All the three of us had planned to do in Manly that day was sit by the water and have a bite to eat. Partway through, we noticed a club next door where you could hire boats.</p>
+<p>I had a hazy recollection of doing this once on the Charles River in Boston in 2023. You sat in a boat with a paddle that had a blade at each end. One stroke on the left, one on the right.</p>
+<p>So we pulled life jackets over whatever we’d happened to wear to afternoon tea and each climbed into a little red <a href="https://manlykayakcentre.com.au/faqs/" target="_blank" rel="noreferrer noopener">kayak</a>.</p>
+<figure class="film at-manly-harbour"><video width="1152" height="648" playsinline controls preload="none" aria-label="Three Little Red Boats" poster="{{ '/assets/blog/sydney/manly-harbour.jpg' | relative_url }}" src="{{ '/assets/blog/sydney/manly-harbour.mp4' | relative_url }}"><a href="{{ '/assets/blog/sydney/manly-harbour.mp4' | relative_url }}">Play Three Little Red Boats</a></video>
+<figcaption>Filmed by Sun Li. Two boats ahead, and a little red tip just peeking into the bottom of the frame. <a class="open-clip" href="{{ '/assets/blog/sydney/manly-harbour.mp4' | relative_url }}" target="_blank" rel="noopener">Open video ↗</a></figcaption>
+</figure>
+<p>I love these few seconds Sun Li filmed. The camera rises and falls with the water. The two little boats ahead draw a little closer, then drift apart. Later the shot tightens and the bow of the third boat disappears.</p>
+<figure class="film at-manly-paddle"><video width="648" height="1152" playsinline controls preload="none" aria-label="Paddling past Sun Li" poster="{{ '/assets/blog/sydney/manly-paddle.jpg' | relative_url }}" src="{{ '/assets/blog/sydney/manly-paddle.mp4' | relative_url }}"><a href="{{ '/assets/blog/sydney/manly-paddle.mp4' | relative_url }}">Play Paddling past Sun Li</a></video>
+<figcaption>Two white paddles, one in my hands, the other coming up from the bottom of the frame. <a class="open-clip" href="{{ '/assets/blog/sydney/manly-paddle.mp4' | relative_url }}" target="_blank" rel="noopener">Open video ↗</a></figcaption>
+</figure>
+<p>It does look rather idyllic. There’s one thing you can’t quite tell from this angle.</p>
+<p>Water was getting into the boat. We’d barely started paddling when my trousers were wet. So were my shoes.</p>
+<p>Luckily, I remembered I had my swimming trunks in the car. I could change into them when we got back and go in for another dip later.</p>
+<p>Back at the car, I had a good rummage.</p>
+<p>I hadn’t brought them.</p>
+<p>In Kiama I’d spent ages in my swimming trunks posing for photos on a grassy slope. In Manly I’d spent ages sitting in seawater in the trousers I usually wear out to dinner.</p>
+<p>We moved the car, then took a break for half an hour or so at Sun Li’s hotel. We borrowed the hairdryer in his room to dry the clothes we were wearing.</p>
+</section>
+
+<section id="ch06-3"><h3><small aria-hidden="true">III</small>Another October</h3>
+<p>We had a terrible dinner that evening. I’ve forgotten the name of the place. The pork and the beef were equally dry and tough.</p>
+<p>Afterwards we went for a walk along Manly Beach. A little way along, I told them that the moment I saw this stretch of sea, I thought of a night in Weihai.</p>
+<p>In October 2023, I went to Weihai with some friends from my undergraduate days. That night the ones who were drinking were talking about their love lives. A few others had got together to play video games. I went down to the beach on my own and rang my mum.</p>
+<p>I cried as we talked.</p>
+<p>I still can’t quite explain why I started crying. It was application season and I had a lot of things up in the air. Or maybe it had suddenly hit me that we really were about to graduate. Once we did, the people around me might start leaving, one by one.</p>
+<p>That night they were all still there. The ones having a drink, the ones playing games. All I had to do to see them was walk back from the beach.</p>
+<p>I was already a little scared.</p>
+<p>When I used to say to a classmate, “Let’s have dinner tonight,” the only thing we had to work out was what to eat. Later on, before you could say that, sometimes you had to ask, “Which city are you in these days?”</p>
+<p>I know that relationships change. Move somewhere else, start doing something different, and the people you run into every day change. Even the little things you want to tell someone about at the end of the day change.</p>
+<p>Still, I keep hoping a few people might be exceptions. That there are some things we get to keep.</p>
+<p>So often it doesn’t work out the way you hope.</p>
+<p>It was only when I got this far in the telling, in Manly, that I realised. Three years ago I’d walked down to the sea alone and made a phone call. Three years later I was walking by the sea again, telling the two people beside me about that call.</p>
+<p>I loved that little stretch of our walk that night, the three of us.</p>
+<p>I don’t know when we’ll get to do it again.</p>
+<p>Soon, I hope.</p>
+</section>
+
+<section id="ch06-4"><h3><small aria-hidden="true">IV</small>Two More to Pick Up</h3>
+<p>Sun Li stayed in Manly that night. Tianzhe and I drove back into the city.</p>
+<p>Yiqun and Haobin had spent the day presenting their posters and the evening at a dinner hosted by Tencent. We swung through the city centre to pick them up and headed back to Kirribilli together.</p>
+<p>Out in the morning to drop people off. Back in the evening to pick them up, one by one.</p>
+<p>Of all the driving I did in Sydney those few days, I suspect that was the trip I made most often.</p>
+</section>
+</article>
+
+<article class="chapter ch07" aria-labelledby="label07" id="ch07">
+<div class="division"><span class="division-n">07</span><div><small>11 December</small><h2 id="label07">Just Follow Me</h2><div class="region">Central Sydney / Manly Beach</div></div></div>
+
+<section id="ch07-1"><h3><small aria-hidden="true">I</small>Shopping for a Bird</h3>
+<p>By 11 December the main conference was over and it was time for the workshops. None of us got up early.</p>
+<p>Sun Li was still on holiday in Manly. The other five of us wanted to go into town for Japanese food at a place called Kobe. That was more or less our entire plan for the day.</p>
+<p>We got to the door at 11.53 am. They opened at noon.</p>
+<p>Seven minutes. Of the five of us, amazingly, not one was willing to wait. We ducked into the place next door for a bowl of Japanese noodles tossed in sauce.</p>
+<p>Once we’d eaten, we had all the time in the world.</p>
+<p>Tianzhe, Lixuan and Yiqun all wanted to buy a bird. The Bird, as we call Arc’teryx in Chinese. We found a shop in central Sydney and spent ages helping them look, but they couldn’t find the styles they wanted. On we went to Ralph Lauren, Burberry and Armani, trying on a great many clothes.</p>
+<figure class="at-christmas"><div class="images"><button class="photo" style="--ratio:0.75000" data-title="December in Sydney" aria-label="Enlarge photo, December in Sydney" aria-haspopup="dialog"><img width="936" height="1248" alt="A Christmas tree in central Sydney hung with red and gold decorations, its tip almost touching the high-rise behind it." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/christmas.jpg' | relative_url }}"></button></div>
+<figcaption>Sydney in December. You go shopping in short sleeves, look up and there’s a Christmas tree this big.</figcaption>
+</figure>
+<p>Tianzhe bought something at Armani. Yiqun bought a tennis racquet. As for me, I was the one who’d been going on about wanting to see Burberry. I was also the one who’d led everyone into one expensive shop after another. Then, towards the end, we passed a Uniqlo.</p>
+<p>I went in.</p>
+<p>I came out with four things. Most items bought by anyone that day. Cheapest, too.</p>
+<p>What can I say? Comfortable, good-looking. Who can resist Uniqlo?</p>
+</section>
+
+<section id="ch07-2"><h3><small aria-hidden="true">II</small>Spatial Intelligence</h3>
+<p>I came out of Uniqlo and found the others. We had one more thing to find.</p>
+<p>Our car.</p>
+<p>On the drive into town that morning, the streets of Sydney had tied me in knots. After two or three wrong turns, people in the car were beginning to question my sense of direction. Then we got to the underground car park and the lanes were impossibly narrow. I was at the wheel of the Prado Haobin had just hired, trying to keep an eye on how much room I had on either side, and the lot of them were giving me grief.</p>
+<p>Well. After all that shopping, they now had absolutely no idea where the car was.</p>
+<p>Nobody had dropped a pin. Nobody had taken a photo.</p>
+<p>“Just follow me.”</p>
+<p>Standing outside Uniqlo, I doubt I could have told you which way to go, where to turn or how many turns it would take. But every time we came to a junction I knew which way to go. I led four people through Sydney’s CBD on instinct alone, and somehow walked them right up to the Prado.</p>
+<p>Everyone was enormously impressed by my spatial intelligence. There was even some discussion of how long it would take a large language model to reach my level.</p>
+<p>I think they gave me a bit too much credit. Give the model a camera, have it take a photo when you park, look at it on the way back. Job done.</p>
+<p>Five of us in AI, and it hadn’t occurred to a single one of us to take a photo.</p>
+<p>This time I handed Haobin the car key. I’d had an earful all morning. Whoever wanted to drive could drive.</p>
+<p>Haobin got in the driver’s seat and headed out. Same car. Same lane we’d come in by that morning. Suddenly everybody in the car noticed, goodness, it was awfully narrow in here, wasn’t it? This really was a tricky bit of driving.</p>
+<p>All this sympathy for Haobin.</p>
+<p>What the fuck had I been driving down that morning, a different road?</p>
+</section>
+
+<section id="ch07-3"><h3><small aria-hidden="true">III</small>Who Loses Their Job First?</h3>
+<p>Haobin drove us to the conference venue, where the five of us split three ways. Lixuan was going to a dinner. Tianzhe and I were meeting a friend. Neither Yiqun nor Haobin had been to Manly, and they wanted to get to the beach while it was still light.</p>
+<p>Tianzhe and I had met our dinner companion at a friend’s wedding. He was a close friend of the one getting married, and a bartender. There were just the three of us at dinner. The food was good. The conversation was even better.</p>
+<p>At the izakaya in Canberra, those of us in AI had already spent an evening worrying about our careers. Here we’d finally managed to get a bartender to dinner, and over the course of the conversation we arrived at a thoroughly dispiriting conclusion.</p>
+<p>If AI really was going to take somebody’s job, it might well come for us AI PhD students first. He might have a few more years yet.</p>
+<p>Then again, who knows? What if somebody invents a brilliant electronic tongue that can tell from one sip exactly what’s in a cocktail and how much of each ingredient went in, more accurately than any of us?</p>
+<p>Would two more drops of lemon juice make it taste better, though?</p>
+<p>I think it’s just right. You think it’s too sour. Another sip. I still think it’s just right. You still think it’s too sour. However good that electronic tongue gets, whose word should it take?</p>
+<p>When you’re writing code, at least some problems have answers you can check by running the thing. Set a cocktail down on the bar and there’s a question you have to ask first. Who’s drinking it?</p>
+</section>
+
+<section id="ch07-4"><h3><small aria-hidden="true">IV</small>Back to Shore</h3>
+<p>While the three of us sat in the city talking about all this, Yiqun was out in the sea at Manly shouting “Help!”</p>
+<p>I wasn’t there. Afterwards I heard the story from both of them and watched the video Haobin had filmed from the shore.</p>
+<p>The opening caption reads 11 December, 5.45 pm.</p>
+<p>Yiqun had changed into his trunks and gone in to play in the surf. He was in the shallows at first. Haobin, filming from the beach, saw that everyone else was having fun much further out and asked why he didn’t go a little further too.</p>
+<p>So Yiqun went a little further.</p>
+<p>That day in Kiama, the three of us had been standing in a line in the path of the waves. Tianzhe behind me, me in the middle. When the big wave came, it was Yiqun, furthest out, who called out first, “That’s a big one!”</p>
+<p>This time, in Haobin’s footage, you can see Yiqun’s swimming trunks at first. Then you can only see him from the shoulders up. Then there’s just a head above the water. For a few seconds, even though I know he’s in the frame and I’m staring straight at that little patch of sea, I can’t find him.</p>
+<p>By the time he tried to swim back, he was really struggling. He was calling for help in the water. Haobin’s phone was still recording.</p>
+<p>Thank goodness there were lifeguards on the beach. In the next shot there’s another person out on the water, and a white rescue board. The two of them lie flat on the board, riding the waves towards the shore. Only when the water’s shallow enough for them to stand can you make out the word on the side of the board. Lifeguard.</p>
+<figure class="film at-back-to-shore"><video width="960" height="1280" playsinline controls preload="none" aria-label="Back to Shore" poster="{{ '/assets/blog/sydney/back-to-shore.jpg' | relative_url }}" src="{{ '/assets/blog/sydney/back-to-shore.mp4' | relative_url }}"><track kind="subtitles" srclang="en" label="English" src="{{ '/assets/blog/sydney/back-to-shore.en.vtt' | relative_url }}" default><a href="{{ '/assets/blog/sydney/back-to-shore.mp4' | relative_url }}">Play Back to Shore</a></video>
+<figcaption>Back to Shore · Manly Beach, 11 December. Filmed by Haobin from the beach. <a class="open-clip" href="{{ '/assets/blog/sydney/back-to-shore.mp4' | relative_url }}" target="_blank" rel="noopener">Open video ↗</a></figcaption>
+</figure>
+<p>The end credits thank two people. First the lifeguard who brought him safely back to shore. Then Haobin, the cameraman.</p>
+<p>When they get to Haobin, the subtitles can’t quite resist.</p>
+<p>“You could’ve called someone to help me!”</p>
+</section>
+
+<section id="ch07-5"><h3><small aria-hidden="true">V</small>Twenty Minutes</h3>
+<p>After dinner, our bartender friend went back to a friend’s place. Haobin drove over to pick up Tianzhe and me.</p>
+<p>It was already half past ten at night and somehow Sydney was still stuck in traffic.</p>
+<p>When we finally made it back to Kirribilli, I wanted a shower. No hot water. I asked around. Nobody had any.</p>
+<p>I very nearly did something quite ridiculous.</p>
+<p>Sun Li was still staying in Manly. Yesterday we’d borrowed the hairdryer in his room. Could I go back today and borrow his shower?</p>
+<p>Twenty minutes to drive there. Have a shower. Twenty minutes to drive back.</p>
+<p>I did the maths and went to bed.</p>
+</section>
+</article>
+
+<article class="chapter ch08" aria-labelledby="label08" id="ch08">
+<div class="division"><span class="division-n">08</span><div><small>12 December</small><h2 id="label08">You Seem Pretty Chill</h2><div class="region">Sydney / NeurIPS / Kirribilli</div></div></div>
+
+<section id="ch08-1"><h3><small aria-hidden="true">I</small>Let’s Try Somewhere Else</h3>
+<p>On the morning of 12 December, I got up and had a hot shower.</p>
+<p>I’d arranged to meet the bartender we’d had dinner with the night before for coffee in town. When we got there, there was a queue. Let’s try somewhere else, then. After coffee the two of us took a leisurely walk through the city, all the way to the NeurIPS venue.</p>
+<p>On the way, I said to him, “You know, you seem pretty chill to me.”</p>
+<p>He said he got anxious too.</p>
+<p>That surprised me a little. Then I thought, if he’d said the same thing to me, I’d probably have given him the same answer.</p>
+<p>I seem pretty chill, too.</p>
+<p>After all I’ve written about Sun Li these past few days, it would be easy to think he spends every waking hour worrying about one thing or another. In fact, outside of travel arrangements, ask Sun Li about most everyday things and he’s as likely as not to say, “I don’t mind. Whatever works.”</p>
+<p>I think I have some idea why “I don’t mind” can come out so quickly sometimes.</p>
+<p>With some things, if I sit down and let myself worry about them properly, from beginning to end, it’s very hard to stop when I should. Once I’ve finished worrying about tomorrow, there’s the day after. Once I’ve worked out all the ways things could go wrong, I have to work out what I’ll do if they really do get that bad.</p>
+<p>By the time I’ve thought it all through, it’s light outside.</p>
+<p>So while I’m still at the very beginning, I hurry up and tell myself, let it go. It doesn’t matter.</p>
+<p>Sometimes I even envy Tianzhe and Yiqun a little. If something bothers them, they can let it bother them good and proper for a while. Maybe they’re more confident than I am that once the thing blows over, the worrying will stop, too.</p>
+<p>Of course, I could be as wrong about them as I was about the bartender.</p>
+<p>One thing I do know for certain. In Shenzhen I sometimes lie tossing and turning in my own bed, still wide awake at six in the morning. Those few days in Sydney, I was actually falling asleep around midnight.</p>
+<p>Maybe Sydney really did help.</p>
+</section>
+
+<section id="ch08-2"><h3><small aria-hidden="true">II</small>The Poster Went to Bondi Too</h3>
+<p>I’d barely finished my stroll with the bartender and arrived at the venue before I joined Sun Li in repeatedly urging a few people to hurry up and get back.</p>
+<p>Yesterday Tianzhe, Yiqun and Lixuan had spent ages at the Arc’teryx shop in the city without finding what they wanted. They’d heard the shop out at Bondi might have it. So today the three of them drove to Bondi.</p>
+<p>At the afternoon workshop, Sun Li, Tianzhe and I were due to present a poster together.</p>
+<p>Tianzhe was in Bondi.</p>
+<p>The poster was in the car.</p>
+<p>Sun Li and I, meanwhile, were at the venue in very good time indeed. Much longer and the two of us would have had to stand in front of a blank board and use hand gestures to give people a rough idea of what our poster used to look like.</p>
+<p>Yiqun was driving back. The way I heard it, a car ahead went through and Yiqun followed. A pedestrian at the roadside, who may have felt Yiqun ought to have stopped and let him cross first, punched the car.</p>
+<p>The Prado acquired a dent.</p>
+<p>We’d been hurrying them along and I imagine they were feeling rushed, too. I wasn’t in the car, so I couldn’t tell you exactly what happened. Luckily, everyone and the poster made it on time. We put it up and had a lovely chat with a few friends who stopped by to see it.</p>
+<p>I’d assumed that by now, at least, yesterday’s shopping mission would be complete.</p>
+<p>When I asked, it turned out Tianzhe had only had a wander near the beach. He hadn’t made it to Arc’teryx at all.</p>
+<p>After we finished presenting the poster, he went out and hailed a cab.</p>
+<p>Back to Bondi.</p>
+<p>This time he went specifically to buy the Bird, then took a cab back.</p>
+<p>He was one of the five people who couldn’t spare seven minutes outside Kobe yesterday at lunchtime.</p>
+</section>
+
+<section id="ch08-3"><h3><small aria-hidden="true">III</small>The Boat We Didn’t Board</h3>
+<p>That evening the workshop had organised a dinner cruise.</p>
+<p>Sun Li and I got to the wharf and took a look at the boat. How was it so small?</p>
+<p>As everyone else filed on board, the two of us turned round, drove back to Kirribilli and had an excellent Japanese dinner near the house.</p>
+<p>By the time we finished eating, they were still on the boat.</p>
+<p>It was early. We’d been staying here a few days and I’d always felt pretty safe in the neighbourhood. It was a lovely place to walk at night. Why not go and see the Harbour Bridge and have one more look across the water at the Opera House all lit up?</p>
+<p>We were walking along when there was a loud bang.</p>
+<p>Then came the sound of a siren.</p>
+<p>It was only when Sun Li called out from behind me that I realised I was the only one still walking. He’d already found something to take cover behind and crouched down.</p>
+<p>“Didn’t you hear that bang just now? And the siren?”</p>
+<p>“Oh. I suppose I did.”</p>
+<p>Up ahead, it looked as though the police had pulled over a car. We never did find out if a tyre had blown or something else had happened. We went the long way round that stretch of road and made it down to the water after all.</p>
+<figure class="at-harbour-lights"><div class="images"><button class="photo" style="--ratio:1.33333" data-title="The Opera House from the north shore" aria-label="Enlarge photo, The Opera House from the north shore" aria-haspopup="dialog"><img width="1248" height="936" alt="Across a stretch of dark water, the white roofs of the Sydney Opera House glow in the night. A row of tiny lights runs along the shore." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/harbour-lights.jpg' | relative_url }}"></button></div>
+<figcaption>Looking across the harbour at the Opera House from Kirribilli.</figcaption>
+</figure>
+<p>I loved staying on this side of Sydney Harbour. Set out for breakfast and you could find yourself under the bridge. Finish dinner, decide it was still early, stroll down to the water and there, on the other side, was the Opera House.</p>
+<p>A few days earlier, in Shenzhen, the three of us had spent a whole evening discussing our first three hours in Australia. Sun Li was the one who’d worried most. Later, when the key went down the drain and Tianzhe and I retreated to the shopping centre, it was Sun Li who called the council and stayed in the car to wait.</p>
+<p>That night I’d heard a bang that loud and kept blithely walking towards it.</p>
+<p>I’m glad Sun Li thought to call me back.</p>
+</section>
+</article>
+
+<article class="chapter ch09" aria-labelledby="label09" id="ch09">
+<div class="division"><span class="division-n">09</span><div><small>13 December</small><h2 id="label09">We Meet Again</h2><div class="region">13 December / Sydney Airport</div></div></div>
+<div class="opener"><button class="photo" style="--ratio:1.04091" data-title="Sydney from my window seat" aria-label="Enlarge photo, Sydney from my window seat" aria-haspopup="dialog"><img width="1248" height="1199" alt="Beneath the clouds, Sydney’s skyline and the Harbour Bridge come into view. A wing reaches in from the right towards the city." loading="lazy" decoding="async" src="{{ '/assets/blog/sydney/window.jpg' | relative_url }}"></button></div>
+
+<section id="ch09-1"><h3><small aria-hidden="true">I</small>Three Flights to Hong Kong</h3>
+<p>On 13 December it was time to go home.</p>
+<p>Six people, some going back to Shanghai, some to Singapore, some to Hong Kong. Never mind the first two destinations. The three people going back to Hong Kong alone had booked three different flights at three different times.</p>
+<p>I still haven’t worked out how we managed that.</p>
+<p>Sun Li left at four in the morning. Of the five of us still at the house, I had the earliest flight. I’m always going on about how much Sun Li fusses over travel plans. The morning I had a plane to catch, there I was at the house bright and early, hurrying one person along, then another, telling everyone to get in the car.</p>
+<p>In the last few days of driving in central Sydney, if there was a wrong turn I could take, I’d pretty much taken it. On this last drive, of all drives, I didn’t take a single one. Maybe it was just that the roads were so empty at eight on a Sunday morning. Or maybe, now that I was running out of time, I’d finally learnt the way.</p>
+<p>We got to Sydney Airport without a hitch and I found a place to pull in. I told the others they had plenty of time before their flights. Could they return the car for me? I had to go and check in.</p>
+<p>I got out of the driver’s seat, grabbed my bags and went off wheeling my suitcase behind me.</p>
+</section>
+
+<section id="ch09-2"><h3><small aria-hidden="true">II</small>Yiqun Caught Up with Me</h3>
+<p>I hadn’t gone far when Yiqun came running up behind me, phone in hand.</p>
+<p>“You forgot your phone.”</p>
+<p>I looked. Sure enough, it was mine. Until he caught up with me I’d had no idea I was missing anything.</p>
+<p>I learnt later that once I’d left, Haobin had got into the driver’s seat. Yiqun picked up a phone in the car to help him navigate and, without thinking, held it up to Haobin’s face.</p>
+<p>It didn’t unlock.</p>
+<p>He tried Haobin’s face a few more times. No luck.</p>
+<p>Only then did it occur to the two of them that the phone they were holding might be mine.</p>
+<p>I thanked Yiqun, took my phone and kept walking. I really had been in too much of a hurry. Thank goodness he’d caught up. A little later and I’d have been inside the terminal. How would he ever have found me in that crowd?</p>
+<p>Just as I reached the check-in counter, the phone I’d only just got back rang.</p>
+<p>Tianzhe.</p>
+</section>
+
+<section id="ch09-3"><h3><small aria-hidden="true">III</small>I Reached into My Pocket</h3>
+<p>“Did you take the car key with you?”</p>
+<p>I put my hand in my pocket.</p>
+<p>There it was.</p>
+<p>The phone I was supposed to take with me, I’d left in the car. The key to the Prado, which I was supposed to hand to Haobin, I’d brought all the way to the check-in counter.</p>
+<p>Good thing Yiqun had just made that dash. Otherwise, when Tianzhe rang me from beside the car, the phone that rang would have been the one inside it that still couldn’t recognise Haobin.</p>
+<p>I quickly told Tianzhe where I was and asked them to come into the terminal to get it. A little while later, Tianzhe and Lixuan came and found me.</p>
+<p>We hired two cars on this trip to Sydney. There were two keys to pass from one hand to another. Both times, one of those hands was mine.</p>
+<p>The first key belonged to the Outlander. Sun Li held it out to me. My hand had already touched his and I still let it slip through our fingers. By the time it reached me, the council had sent a man out and the Outlander was down a wheel.</p>
+<p>The second was the Prado’s. I’d handed over the entire car and kept the key safe and sound in my pocket.</p>
+<p>The first one slipped through my fingers when I was supposed to take it. The second stayed in my pocket when I was supposed to hand it over.</p>
+<p>Tianzhe and Lixuan took the key and went back to return the car. We all caught our respective flights in the end.</p>
+<p>Writing this, I’ve suddenly realised I’m rather fond of that last piece of foolishness on my way out.</p>
+<p>On the beach in Manly I’d told Tianzhe and Sun Li about that night in Weihai. I’d been thinking what a lovely few days we’d had, and how, once we’d all gone our separate ways, there was no telling how long it would be before we could get together again.</p>
+<p>Soon, I hoped.</p>
+<p>That morning at the airport, it took me three goes just to say goodbye.</p>
+<p>The first time, I walked off with my suitcase. I’d barely gone a few steps before Yiqun came running after me.</p>
+<p>The second time, I said goodbye to Yiqun. I’d only just made it to the check-in counter when Tianzhe and Lixuan turned up.</p>
+<p>The third time, I gave them the car key.</p>
+<p>This time I really had nothing left on me to give back.</p>
+<p>Let’s see each other a little sooner next time, shall we?</p>
+</section>
+</article>
+</main>
+<footer>
+  <a href="{{ '/blog/travel/' | relative_url }}">← Travel</a>
+  <span>Sydney Stories · The End</span>
+  <a href="#top">Back to top ↑</a>
+</footer>
+<dialog id="light" aria-label="Photo viewer">
+<div class="bar"><span id="where" aria-live="polite"></span><button id="close" autofocus>Close ×</button></div>
+<img id="big" alt="">
+<div class="bar"><button id="prev">← Previous</button><span id="num"></span><button id="next">Next →</button></div>
+</dialog>

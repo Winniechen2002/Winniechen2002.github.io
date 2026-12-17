@@ -1,24 +1,30 @@
 ---
 ---
 <!doctype html>
-<html lang="zh-CN"{% if page.journal == "travel" %} class="travel"{% endif %}>
+{% if page.journal == 'story' or page.journal == 'translation' %}{% assign reader = true %}{% endif %}
+<html lang="{{ page.lang | default: 'zh-CN' }}"{% if page.journal == "travel" %} class="travel"{% endif %}>
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="{% if page.journal == 'blog' %}#101212{% else %}#fcf7ee{% endif %}">
-  <title>{{ page.title | escape }} · 陈枫</title>
+  <title>{{ page.title | escape }} · {% if page.lang == 'en' %}Chen Feng{% else %}陈枫{% endif %}</title>
   <meta name="description" content="{{ page.description | escape }}">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
+  {% if page.alternate_url %}
+  <link rel="alternate" hreflang="{{ page.lang }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{{ page.alternate_lang }}" href="{{ page.alternate_url | absolute_url }}">
+  {% endif %}
   <link rel="icon" href="{{ '/images/monogram.svg' | relative_url }}" type="image/svg+xml">
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
-  <meta property="og:locale" content="zh_CN">
-  <meta property="og:type" content="{% if page.journal == 'story' %}article{% else %}website{% endif %}">
+  <meta property="og:locale" content="{% if page.lang == 'en' %}en_AU{% else %}zh_CN{% endif %}">
+  {% if page.alternate_url %}<meta property="og:locale:alternate" content="{% if page.lang == 'en' %}zh_CN{% else %}en_AU{% endif %}">{% endif %}
+  <meta property="og:type" content="{% if reader %}article{% else %}website{% endif %}">
   {% if page.cover %}<meta property="og:image" content="{{ page.cover | absolute_url }}">
   <meta property="og:image:alt" content="{{ page.cover_alt | escape }}">{% endif %}
-  {% if page.journal == "story" %}
+  {% if reader %}
   {% if page.cover %}
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ page.title | escape }}">
@@ -34,7 +40,7 @@
   {% endif %}
 </head>
 <body id="top">
-  {% if page.journal == "story" %}
+  {% if reader %}
   {{ content }}
   {% else %}
   <a href="#journal" class="skip-link">跳至正文</a>
