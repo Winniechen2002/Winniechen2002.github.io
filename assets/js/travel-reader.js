@@ -14,6 +14,8 @@
   const issue = active.textContent;
   let index = 0;
   let current = -2;
+  let previousWidth = innerWidth;
+  let atCommentHeading = false;
 
   function showPhoto(i) {
     index = (i + photos.length) % photos.length;
@@ -61,6 +63,14 @@
   }));
 
   function updateReadingPosition() {
+    // Keep the composer in view when rotation or a panel resize reflows the story.
+    if (previousWidth !== innerWidth) {
+      previousWidth = innerWidth;
+      const here = chapters[current];
+      if (atCommentHeading && here?.id === 'comments' && !document.activeElement?.closest('form')) {
+        here.scrollIntoView({block:'start', behavior:'instant'});
+      }
+    }
     // The length of the conversation should never change reading progress.
     const full = story.getBoundingClientRect().bottom + window.scrollY - window.innerHeight;
     const fraction = full > 0 ? Math.max(0, Math.min(1, window.scrollY / full)) : 0;
@@ -72,6 +82,7 @@
       const top = chapter.getBoundingClientRect().top;
       if (top <= Math.max(innerHeight * .32, 90) || (chapter.id === 'comments' && atBottom)) n = i;
     });
+    atCommentHeading = chapters[n]?.id === 'comments' && chapters[n].getBoundingClientRect().top >= 0;
     if (n === current) return;
     current = n;
     if (language) language.hash = n < 0 ? '' : entries[n].hash;
