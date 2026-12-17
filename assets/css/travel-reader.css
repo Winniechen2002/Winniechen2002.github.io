@@ -1,0 +1,177 @@
+/* 悉尼小故事 — typography and colors for the travel reader. */
+:root {
+  color-scheme: light;
+  --paper: #fcf7ee;
+  --ink: #38291f;
+  --meta: #745d4b;
+  --rust: #98421f;
+  --clay: #af532b;
+  --line: #dfcfba;
+  --serif: Georgia, "Songti SC", STZhongsong, STSong, SimSun, serif;
+  --display: STZhongsong, "Songti SC", SimSun, serif;
+  --ui: "Segoe UI", "PingFang SC", "Microsoft YaHei UI", sans-serif;
+}
+*, *::before, *::after {box-sizing: border-box}
+html {scroll-padding-top:78px; scrollbar-gutter:stable}
+body {margin:0; color:var(--ink); background:var(--paper); font:18px/1.95 var(--serif); -webkit-text-size-adjust:100%; text-rendering:optimizeLegibility}
+button {border:0; background:none; font:inherit; margin:0; padding:0; color:inherit; cursor:pointer; touch-action:manipulation}
+:is(button,a,summary):focus-visible {outline:3px solid #ba6429; outline-offset:4px}
+a {color:var(--rust); text-underline-offset:.27em; text-decoration:underline 1px #cfa181}
+a:hover {text-decoration-color:currentColor}
+::selection {background:#f3cfac; color:#422516}
+#progress {position:fixed; inset:0 auto auto 0; width:100%; height:3px; background:var(--clay); transform-origin:left; transform:scaleX(0); z-index:10}
+.book-bar {background:var(--paper); position:sticky; top:0; z-index:5; border-bottom:1px solid var(--line); font:14px/1.5 var(--ui)}
+.barinner {height:64px; display:flex; align-items:center; width:min(92%,1110px); margin:auto; position:relative; gap:22px}
+.path {display:flex; gap:12px; align-items:center; padding-right:22px; border-right:1px solid var(--line); white-space:nowrap}
+.path span {color:#a98668}
+.path a {color:var(--meta); text-decoration:none}
+.path a:hover, footer a:hover {text-decoration:underline}
+.logo {font:18px var(--display); letter-spacing:.13em; color:var(--ink); display:flex; align-items:center; gap:13px; text-decoration:none; white-space:nowrap}
+.logo svg {color:var(--rust); transform:rotate(-20deg)}
+#active {margin-left:auto; color:var(--meta); letter-spacing:.03em; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+#toc {flex:none}
+summary {display:flex; align-items:center; gap:11px; list-style:none; cursor:pointer; color:var(--rust); letter-spacing:.08em; padding:12px 0}
+summary::-webkit-details-marker {display:none}
+summary span {width:15px; height:7px; border-block:1.5px solid currentColor}
+details[open] summary span {height:2px; border-bottom:0}
+#toc nav {position:absolute; top:100%; right:0; width:min(330px,94vw); padding:12px 25px 18px; max-height:calc(100vh - 76px); max-height:calc(100dvh - 76px); overflow-y:auto; background:#fffbf3; border-top:2px solid var(--clay); box-shadow:0 14px 35px #47290d24; overscroll-behavior:contain}
+#toc nav a {display:flex; align-items:center; gap:19px; min-height:46px; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line); font:16px/1.65 var(--serif)}
+#toc i {font:italic 15px Georgia,serif; color:var(--rust)}
+#toc a:last-child {border:0}
+#toc a:is(:hover,[aria-current]) {color:var(--rust); font-weight:bold}
+
+/* Bondi at dusk */
+.hero {position:relative; width:min(92%,1110px); margin:20px auto 0; color:#fffdf8; isolation:isolate}
+.photo {display:block; cursor:zoom-in; width:100%}
+.photo img {display:block; width:100%; height:auto}
+.hero .photo {height:clamp(350px,36vw,512px); overflow:hidden}
+.hero .photo img {height:100%; object-fit:cover; object-position:34% 61%}
+.hero::after {content:""; position:absolute; inset:0; background:linear-gradient(3deg,rgba(32,16,8,.79),rgba(40,21,12,.5) 35%,transparent 68%); pointer-events:none}
+.hero .type {position:absolute; left:6%; bottom:10%; text-shadow:0 1px 5px #27150c9c,0 2px 12px #27150c66; pointer-events:none; z-index:1}
+h1 {font:500 clamp(38px,4.55vw,66px)/1.4 var(--display); letter-spacing:.055em; margin:0 0 14px}
+.folio {font:13px/1.5 Georgia,serif; letter-spacing:.24em; margin-bottom:16px}
+.credit {font:15px/1.5 var(--ui); letter-spacing:.1em}
+
+.chapter {width:87%; max-width:37em; margin:0 auto 1em; padding:0 0 2.2em; scroll-margin-top:-10px}
+.division {display:flex; align-items:center; gap:26px; padding:2.6em 0 2.1em; border-top:1px solid var(--line)}
+.division-n {font:italic clamp(48px,5.2vw,74px)/1 Georgia,serif; color:var(--clay); letter-spacing:-.06em}
+.division h2 {font:500 clamp(29px,3.6vw,44px)/1.45 var(--display); letter-spacing:.035em; margin:4px 0 7px}
+.division small,.region {display:block; font:13px/1.6 var(--ui); letter-spacing:.08em; color:var(--meta)}
+.division small {color:var(--rust)}
+.ch01 .division {border:0}
+.opener {width:min(1000px,88vw); margin:0 0 2.3em 50%; transform:translateX(-50%)}
+.opener .photo img {max-height:min(68vh,604px); object-fit:contain}
+.ch09 .opener {width:min(100%,550px)}
+section {margin:3.15em 0}
+.division+section {margin-top:.5em}
+.opener+section {margin-top:2.25em}
+section:last-child {margin-bottom:.6em}
+h3 {display:flex; gap:17px; align-items:center; font:500 26px/1.5 var(--display); letter-spacing:.035em; margin:0 0 23px}
+h3 small {display:flex; gap:17px; align-items:center; font:500 17px/1.3 var(--display); color:var(--rust)}
+h3 small::after {content:""; width:30px; height:1px; background:#c49069}
+p {margin:.88em 0; letter-spacing:.012em; line-break:strict; overflow-wrap:break-word; text-wrap:pretty}
+.verse {font:normal 1.17em/1.8 STKaiti,KaiTi,var(--serif); color:var(--rust); text-align:center; letter-spacing:.045em; margin:1.7em auto; text-wrap:balance}
+.memory {font:14px/1.9 var(--ui); color:var(--meta); padding:1.3em 0; border-block:1px solid var(--line); margin:2em 0}
+.memory a {display:inline-block}
+.ch09 section:last-child p:last-child {color:var(--rust); font-size:1.14em; margin:2em 0 .7em}
+.ch09 {margin-bottom:0}
+
+/* Each pair follows the aspect ratios of the original photographs. */
+figure {margin:2em 0; width:100%; break-inside:avoid}
+.images {display:flex; align-items:center; justify-content:center; gap:12px}
+.images .photo {min-width:0; flex:var(--ratio) 1 0%}
+figure img {background:#eee5d9}
+figcaption {font:14px/1.75 var(--ui); margin:11px 0 0; letter-spacing:.01em; color:var(--meta); text-align:center; text-wrap:pretty}
+@media(min-width:950px) {section figure {width:116%; margin-left:-8%}}
+.at-lunch,.at-daybreak,.at-bridge,.at-beam,.at-christmas {width:min(100%,565px); margin-inline:auto}
+.at-christmas {width:min(88%,445px)}
+.at-gull,.at-boat,.at-on-the-hill,.at-harbour-lights {width:min(94vw,1000px); margin-left:50%; transform:translateX(-50%)}
+.at-gull figcaption {color:var(--rust); letter-spacing:.16em}
+.tail {display:grid; grid-template-columns:1fr 42%; align-items:center; column-gap:7%; border-top:1px solid var(--line); padding:2.25em 0 .4em}
+.tail h3 {font:14px/1.6 var(--ui); letter-spacing:.12em; color:var(--rust); margin:0 0 1em}
+.tail p {margin:.5em 0; font-size:17px}
+.tail .caption {font-family:STKaiti,KaiTi,var(--serif); font-size:20px; color:var(--rust); line-height:1.6; margin-top:1em}
+.tail figure {margin:0}
+.film video {width:100%; height:auto; max-height:78vh; display:block; object-fit:contain; background:#251b14}
+.at-manly-paddle {width:min(92%,372px,42vh); margin-inline:auto}
+.at-back-to-shore {width:min(100%,488px,56vh); margin-inline:auto}
+.open-clip {white-space:nowrap; font-size:13px}
+footer {width:min(87%,684px); margin:0 auto 60px; display:flex; justify-content:space-between; align-items:center; gap:12px; border-top:1px solid var(--line); padding-top:20px; color:var(--meta); font:14px/1.6 var(--ui)}
+footer a {text-decoration:none}
+dialog {position:fixed; inset:0; width:100%; height:100%; max-width:none; max-height:none; border:0; background:#18130f; color:white; margin:0; padding:0 3vw; font:15px/1.6 var(--ui)}
+dialog::backdrop {background:#18130f}
+dialog[open] {display:grid; grid-template-rows:auto minmax(0,1fr) auto}
+body:has(dialog[open]) {overflow:hidden}
+.bar {display:flex; align-items:center; justify-content:space-between; gap:15px; padding:10px 0}
+.bar button {padding:7px 4px; white-space:nowrap; min-height:44px}
+.bar span {font-size:14px; color:#e3d7cb; letter-spacing:.06em}
+#big {width:100%; height:100%; object-fit:contain; min-height:0; cursor:zoom-out}
+@media(max-width:740px) {
+  html {scroll-padding-top:72px; scrollbar-gutter:auto}
+  .barinner {width:90%; height:55px; gap:12px}
+  .logo {font-size:16px; letter-spacing:.065em; gap:6px}
+  .logo svg {width:26px}
+  .path {gap:7px; padding-right:10px; font-size:13px}
+  #active {font-size:12px}
+  summary {font-size:13px; gap:7px}
+  #toc nav {width:min(89vw,320px)}
+  .hero {width:100%; margin-top:0}
+  .hero .photo {height:clamp(235px,70vw,352px)}
+  .hero .photo img {object-position:24% 65%}
+  .hero .type {bottom:9%}
+  h1 {font-size:clamp(24px,8.35vw,45px); letter-spacing:.015em; margin:0 0 9px}
+  .folio {font-size:10.5px; margin-bottom:11px}
+  .credit {font-size:12px}
+  body {font-size:17.5px; line-height:1.94}
+  .chapter {width:88%; padding-bottom:1.25em}
+  .division {padding:1.75em 0; gap:18px}
+  .division-n {font-size:45px}
+  .division h2 {font-size:clamp(23px,6.7vw,34px); letter-spacing:0}
+  .division small,.region {font-size:12px; letter-spacing:.02em}
+  .opener,.at-gull,.at-boat,.at-on-the-hill,.at-harbour-lights {width:calc(100% / .88)}
+  .ch09 .opener {width:100%}
+  section {margin:2.4em 0}
+  h3 {font-size:22px; margin-bottom:17px; gap:12px}
+  h3 small {font-size:16px; gap:12px}
+  h3 small::after {width:21px}
+  p {margin:.83em 0}
+  .verse {font-size:1.02em; letter-spacing:0}
+  figure {margin-block:1.7em}
+  .images {gap:6px}
+  figcaption {font-size:13px; letter-spacing:0; margin-top:8px; padding-inline:6px}
+  .tail {display:block; padding-top:1.8em}
+  .tail figure {margin:1.3em auto .6em; width:min(88%,340px)}
+  footer {width:88%; margin-bottom:36px; font-size:12px; letter-spacing:0}
+  .bar {padding:8px 1vw}
+  .bar span {font-size:12px; padding:0 6px}
+}
+@media(max-width:540px) {
+  #active {display:none}
+  #toc {margin-left:auto}
+}
+@media(max-width:363px) {
+  .barinner {width:92%; gap:8px}
+  .division {gap:13px}
+  .division-n {font-size:36px}
+  .region {letter-spacing:-.03em}
+  h3 {font-size:21px}
+}
+@media print {
+  #progress,.book-bar,dialog,footer,.open-clip {display:none!important}
+  html {scrollbar-gutter:auto}
+  body {font-size:11pt; line-height:1.65; background:white; color:#18140f}
+  main,.chapter {width:100%; max-width:none}
+  .chapter+.chapter {break-before:page}
+  section {margin:1.5em auto}
+  .hero {width:100%; print-color-adjust:exact; -webkit-print-color-adjust:exact}
+  .hero .photo {height:260px}
+  h1 {font-size:33pt}
+  .division,h3 {break-after:avoid}
+  .division {padding:5mm 0}
+  .division h2 {font-size:25pt}
+  h3 {font-size:18pt}
+  p {orphans:2; widows:2}
+  section figure,.opener {margin:1.5em auto; width:74%; transform:none}
+  .tail,figure {break-inside:avoid}
+  figcaption {font-size:10pt}
+}

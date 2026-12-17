@@ -2,11 +2,11 @@
 
 <header class="personal-header">
   <div class="personal-header__inner">
-    <a class="personal-brand" href="{{ base_path }}/" aria-label="Chen Feng — home">Chen Feng</a>
+    <a class="personal-brand" href="{{ base_path }}/" aria-label="{% if page.journal %}陈枫，首页{% else %}Chen Feng — home{% endif %}">{% if page.journal %}陈枫{% else %}Chen Feng{% endif %}</a>
     <nav class="personal-nav" aria-label="Main navigation">
       <a href="{{ base_path }}/"{% if page.url == '/' %} aria-current="page"{% endif %}>About</a>
       {% for link in site.data.navigation.main %}
-      <a href="{% unless link.url contains 'http' %}{{ base_path }}{% endunless %}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% elsif page.collection == 'publications' and link.url == '/publications/' %} aria-current="location"{% elsif page.collection == 'talks' and link.url == '/talks/' %} aria-current="location"{% endif %}>{{ link.title }}</a>
+      <a href="{% unless link.url contains 'http' %}{{ base_path }}{% endunless %}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% elsif page.journal and link.url == '/blog/' %} aria-current="location"{% elsif page.collection == 'publications' and link.url == '/publications/' %} aria-current="location"{% elsif page.collection == 'talks' and link.url == '/talks/' %} aria-current="location"{% endif %}>{{ link.title }}</a>
       {% endfor %}
     </nav>
     <a class="header-contact" href="mailto:cf24@connect.hku.hk">Email</a>

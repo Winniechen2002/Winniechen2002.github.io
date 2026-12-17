@@ -1,0 +1,39 @@
+---
+layout: journal
+journal: travel
+title: 游记
+permalink: /blog/travel/
+description: "陈枫的游记。悉尼、卧龙岗、堪培拉，还有一起上路的朋友们。"
+---
+{% assign stories = site.pages | where: "journal", "story" | sort: "written" | reverse %}
+<header class="journal-heading">
+  <h1><a href="{{ '/blog/' | relative_url }}">Blog</a><span aria-hidden="true">/</span>游记</h1>
+  <svg class="evening" viewBox="0 0 106 44" width="106" height="44" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" aria-hidden="true">
+    <path d="M31 27a19 19 0 0 1 38 0M5 27h91M29 33h45m-33 6h23M75 12q5-1 8 3 2-5 10-6M67 4q4 0 5 2 2-3 6-4"/>
+  </svg>
+</header>
+{% for entry in stories %}
+<article class="travel-entry">
+  <a class="entry-link" href="{{ entry.url | relative_url }}">
+    <img src="{{ entry.cover | relative_url }}" alt="{{ entry.cover_alt | escape }}" width="1552" height="920" {% if forloop.first %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
+    <p class="dateline">{{ entry.series }}<span>·</span>{{ entry.month }}</p>
+    <h2>{{ entry.title | escape }}</h2>
+    <p class="intro">{% assign lines = entry.teaser | split: "。" %}{% for line in lines %}{% if line != "" %}<span>{{ line }}。</span>{% endif %}{% endfor %}</p>
+    <span class="read-more">从头读起 <span aria-hidden="true">→</span></span>
+  </a>
+  <nav class="chapters" aria-label="跳读《{{ entry.title | escape }}》">
+    <h3>篇目</h3>
+    <ol>
+      {% for chapter in entry.chapters %}
+      <li><a href="{{ entry.url | relative_url }}#{{ chapter.id }}"><i>{{ chapter.no }}</i><span>{{ chapter.title | escape }}</span><span aria-hidden="true">↗</span></a></li>
+      {% endfor %}
+    </ol>
+    {% if entry.pdf %}
+    <a class="download" href="{{ entry.pdf | relative_url }}" download="{{ entry.title | escape }}（电脑阅读版）.pdf">
+      <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v11m-4-4 4 4 4-4M3 13v4h14v-4"/></svg>
+      下载电脑阅读版 <span>PDF · {{ entry.pdf_size }}</span>
+    </a>
+    {% endif %}
+  </nav>
+</article>
+{% endfor %}

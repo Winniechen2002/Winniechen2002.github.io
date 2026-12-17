@@ -1,0 +1,40 @@
+---
+---
+<!doctype html>
+<html lang="zh-CN"{% if page.journal == "travel" %} class="travel"{% endif %}>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="{% if page.journal == 'blog' %}#101212{% else %}#fcf7ee{% endif %}">
+  <title>{{ page.title | escape }} · 陈枫</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" href="{{ '/images/monogram.svg' | relative_url }}" type="image/svg+xml">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:type" content="{% if page.journal == 'story' %}article{% else %}website{% endif %}">
+  {% if page.cover %}<meta property="og:image" content="{{ page.cover | absolute_url }}">
+  <meta property="og:image:alt" content="{{ page.cover_alt | escape }}">{% endif %}
+  {% if page.journal == "story" %}
+  <link rel="stylesheet" href="{{ '/assets/css/travel-reader.css' | relative_url }}">
+  <script defer src="{{ '/assets/js/travel-reader.js' | relative_url }}"></script>
+  {% else %}
+  <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/journal.css' | relative_url }}">
+  {% endif %}
+</head>
+<body id="top">
+  {% if page.journal == "story" %}
+  {{ content }}
+  {% else %}
+  <a href="#journal" class="skip-link">跳至正文</a>
+  {% include masthead.html %}
+  <main id="journal" tabindex="-1">
+    {{ content }}
+  </main>
+  {% endif %}
+</body>
+</html>

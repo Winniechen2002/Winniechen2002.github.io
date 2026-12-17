@@ -1,0 +1,24 @@
+---
+layout: journal
+journal: blog
+title: Blog
+permalink: /blog/
+description: "陈枫的博客。游记，从悉尼的两把车钥匙写起。"
+---
+{% assign stories = site.pages | where: "journal", "story" | sort: "written" | reverse %}
+{% assign latest = stories | first %}
+<header class="journal-heading">
+  <h1>Blog</h1>
+</header>
+<section class="shelf" aria-labelledby="travel-shelf">
+  <h2 id="travel-shelf"><a href="{{ '/blog/travel/' | relative_url }}">游记 <span aria-hidden="true">→</span></a></h2>
+  <a class="featured-story" href="{{ latest.url | relative_url }}">
+    <img src="{{ latest.cover | relative_url }}" alt="{{ latest.cover_alt | escape }}" width="1552" height="920" fetchpriority="high">
+    <div class="feature-copy">
+      <p class="dateline">{{ latest.series }}<span>·</span>{{ latest.month }}</p>
+      <h3>{{ latest.title | escape }}</h3>
+      <p class="intro">{{ latest.opening }}</p>
+      <span class="read-more">阅读全文 <span aria-hidden="true">→</span></span>
+    </div>
+  </a>
+</section>

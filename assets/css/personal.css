@@ -141,6 +141,15 @@ a:focus-visible,summary:focus-visible,button:focus-visible {outline:2px solid va
   .contact-section {padding-bottom:36px;}
   .page__footer footer {padding:24px 22px 88px;}
 }
+@media(max-width:460px) {
+  .personal-nav {
+    display:grid;
+    grid-template-columns:repeat(4,max-content);
+    justify-content:space-between;
+    justify-items:start;
+    gap:3px 8px;
+  }
+}
 @media(prefers-reduced-motion:reduce) {
   html {scroll-behavior:auto;}
   *,*:before,*:after {animation:none!important;transition:none!important;}
