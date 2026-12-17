@@ -1,0 +1,193 @@
+/* Shared by the two Sydney editions. Keep controls out of the annotated text flow. */
+#toc-comments[hidden],
+:is(.reader-actions,#comments,#passage,#quote-action,.reader-toast)[hidden],
+:is(.reader-actions,#comments,#passage) [hidden] {display:none!important}
+.reader-actions,#comments {width:min(87%,37em); margin-inline:auto}
+.reader-actions {
+  display:flex; flex-wrap:wrap; align-items:center; gap:0 1.05rem;
+  margin-top:1.3em; padding-bottom:1em; border-bottom:1px solid var(--line);
+}
+.reader-actions + .preface {margin-top:1.8em}
+.reader-actions :is(button,a),.note-tip,#count-detail,.notes-connection,
+:is(#comments,#passage) :is(button,input,.note-privacy,.note-result,.char-count,.note-by,.no-notes,.note-ref,.other-quote,.confirm-remove),
+.reader-toast,#quote-action {font:400 .9rem/1.55 var(--ui)}
+.reader-actions :is(button,a),.notes-heading button,#quote-action {
+  display:inline-flex; align-items:center; justify-content:center; gap:.42rem; min-height:44px;
+  color:var(--meta); text-decoration:none; white-space:nowrap;
+}
+:is(.reader-actions,.notes-heading,#quote-action) svg {
+  flex:none; width:1.18rem; height:1.18rem; stroke:currentColor; fill:none;
+  stroke-width:1.6; stroke-linecap:round; stroke-linejoin:round;
+}
+.reader-actions [data-total],.char-count {font-variant-numeric:tabular-nums}
+.reader-actions :is(button,a):hover,.notes-heading button:hover {color:var(--rust)}
+:is(.reader-actions,#comments,#passage) button:disabled {cursor:progress; opacity:.65}
+.reader-actions #heart {
+  padding:.24em .95em; background:#fffaf3; border:1px solid #d5ab90;
+  color:var(--rust); border-radius:2rem; transition:background .15s,border-color .15s;
+}
+.reader-actions #heart:hover {border-color:var(--clay)}
+#heart svg {transform:translateY(-1px)}
+#heart[aria-pressed=true] {background:#fce4d7; border-color:#c67554; color:#a6361c}
+#heart[aria-pressed=true] svg {fill:currentColor}
+.note-tip {margin-left:auto; color:var(--meta); text-align:right}
+.note-tip span {text-decoration:underline dotted var(--clay); text-underline-offset:5px}
+#count-detail,.notes-connection {flex-basis:100%; color:var(--meta); overflow-wrap:anywhere; padding:.65rem 0 0}
+#count-detail {order:2; padding:.9rem .1rem 0}
+.notes-connection {order:3}
+.notes-connection [data-reload] {color:var(--rust); text-decoration:underline; text-underline-offset:4px; min-height:36px}
+
+/* End-of-story guestbook */
+#comments {border-top:1px solid var(--line); margin-top:0; margin-bottom:2.5em; padding-top:2.1em; outline:none}
+#comments:focus-visible {outline:none}
+.notes-heading,.paper-head,.note-by,.note-send,.confirm-remove,.note-ref {
+  display:flex; align-items:center; gap:.55rem .85rem; flex-wrap:wrap;
+}
+.notes-heading {justify-content:space-between; gap:12px; margin-bottom:1.2em}
+.notes-heading h2,.paper-head h2 {font:500 1.75rem/1.4 var(--display); margin:0; letter-spacing:.04em}
+html[lang=en] :is(.notes-heading,.paper-head) h2 {letter-spacing:-.02em}
+.notes-heading small {font:1rem Georgia,serif; color:var(--clay); margin-left:.17em; font-variant-numeric:tabular-nums}
+.note-editor {margin:0}
+.paper-input {border:1px solid #d7c3ab; border-radius:.66rem; padding:.9rem 1.08rem; background:#fffdf9}
+.paper-input:focus-within {border-color:var(--clay); box-shadow:0 0 0 2px #af532b11}
+.note-editor textarea,.note-editor input {
+  display:block; min-width:0; border:0; background:transparent; padding:.15rem 0;
+  margin:0; border-radius:0; outline:none; color:var(--ink); font:1.04rem/1.75 var(--ui);
+}
+.note-editor textarea {width:100%; min-height:5.25rem; max-height:45vh; resize:vertical; overflow-wrap:anywhere}
+:is(#passage,#comments) .note-editor input {font-size:1rem; line-height:1.65; min-height:40px; width:11.5rem; max-width:50%}
+.note-editor :is(textarea,input)::placeholder {color:#877669; opacity:1}
+.note-editor :is(textarea,input):focus-visible {background:linear-gradient(#bb7756,#bb7756) bottom left/2rem 1px no-repeat}
+.note-send {margin-top:.65rem; border-top:1px solid #eadccc; padding-top:.72rem; flex-wrap:nowrap; gap:.65rem}
+.char-count {margin-left:auto; color:var(--meta)}
+:is(#comments,#passage) .note-editor button[type=submit] {
+  border-radius:2rem; white-space:nowrap; min-height:42px; padding:.55rem 1.4rem; color:#fff;
+  background:var(--rust); font-weight:500;
+}
+:is(#comments,#passage) .note-editor button[type=submit]:hover {background:#773419}
+.note-privacy,.note-result {margin-top:.68rem; color:var(--meta)}
+.note-result {color:#526235}
+.note-result.warning {color:#9a3525}
+.notes-filters {display:flex; column-gap:1.3rem; margin:1.55em 0 0; border-bottom:1px solid var(--line)}
+.notes-filters button {min-height:44px; padding:0 .15em; color:var(--meta); border-bottom:2px solid transparent}
+.notes-filters button[aria-pressed=true] {color:var(--rust); border-color:var(--clay)}
+.no-notes {color:var(--meta); padding:1.65rem 0 .25rem}
+.reader-note {padding:1.25rem 0 .9rem; border-bottom:1px solid var(--line)}
+.reader-note:last-child {border:0}
+.note-by {color:var(--meta); row-gap:.12rem}
+.note-name {font-weight:600; color:var(--ink); overflow-wrap:anywhere; min-width:0}
+.note-by time {font-size:.81rem}
+.note-list .note-body {
+  font:1.02rem/1.74 var(--ui); color:var(--ink); margin:.45rem 0; letter-spacing:0;
+  white-space:pre-wrap; overflow-wrap:anywhere; unicode-bidi:plaintext;
+}
+:is(#comments,#passage) .withdraw {margin-left:auto; color:var(--rust); min-height:36px}
+.confirm-remove {color:var(--meta); margin-top:.65rem}
+.confirm-remove span {margin-right:auto}
+.confirm-remove button {min-height:40px}
+:is(#comments,#passage) .confirm-remove .withdraw {margin:0}
+#more-notes {display:block; min-height:44px; margin:1em auto; color:var(--rust)}
+.note-excerpt {border-left:2px solid #c78053; padding:.25rem 0 .25rem 1rem; margin:.9rem 0; color:var(--meta)}
+.note-ref {gap:.4rem 1rem; color:var(--rust)}
+.note-excerpt blockquote {
+  margin:.28rem 0 0; font:1rem/1.7 var(--serif); color:var(--ink); white-space:pre-wrap;
+  max-height:11.5rem; overflow:auto; overflow-wrap:anywhere; overscroll-behavior:contain;
+}
+.jump-note {color:var(--rust); text-decoration:underline; text-decoration-color:#d8a289; text-underline-offset:.25em; min-height:32px}
+.other-quote,.note-unavailable {display:block; color:var(--meta); margin-top:.44rem}
+.note-unavailable {font:normal .9rem/1.5 var(--ui)}
+:is(#comments,#passage) button:is(.withdraw,.jump-note,#more-notes):hover {text-decoration:underline}
+
+/* Inline pick, discussion marks, and passage sheet. */
+#quote-action,.reader-toast {
+  position:fixed; z-index:11; color:#fffaf3; background:#493023; border-radius:2em;
+  padding:.53rem 1.05rem; box-shadow:0 4px 16px #34170e22; font-weight:500;
+}
+#quote-action {bottom:auto; touch-action:manipulation; user-select:none; -webkit-user-select:none}
+#quote-action:hover {background:var(--rust)}
+.reader-toast {z-index:12; bottom:calc(1.45rem + env(safe-area-inset-bottom)); left:50%; transform:translateX(-50%); width:max-content; max-width:86vw; pointer-events:none; text-align:center; border-radius:.75rem}
+#read [data-annotated] {position:relative}
+#read .reader-ink {
+  color:inherit; background:transparent; border-bottom:1.5px dashed #c37b51;
+  cursor:pointer; text-underline-offset:.23em;
+}
+#read .reader-ink:hover,#read .note-focus {background:#fae5c5}
+#read .margin-note {
+  position:absolute; top:0; left:100%; display:flex; justify-content:center; align-items:center;
+  width:min(3.2rem,6vw); height:2.15rem; color:var(--rust); font:500 .8rem/1.3 var(--ui);
+  font-variant-numeric:tabular-nums; user-select:none; -webkit-user-select:none;
+}
+#read .margin-note::before {
+  content:attr(data-size); display:grid; place-items:center; padding:0 .28em; min-width:1.5em;
+  height:1.5em; border:1px solid #d5a385; border-radius:.58em .58em .58em 0; background:#fff5e9;
+}
+#read .margin-note:hover::before,#read .margin-note:focus-visible::before {background:var(--rust); color:#fff; border-color:var(--rust)}
+#read figcaption .margin-note {position:static; display:inline-grid; width:2em; height:1.7em; vertical-align:middle}
+#passage {
+  width:min(91vw,36rem); height:fit-content; max-width:none; max-height:min(85dvh,48rem);
+  padding:0; background:var(--paper); color:var(--ink); margin:auto; border-radius:1rem; box-shadow:0 22px 80px #26150530;
+  font:1rem/1.7 var(--serif); overflow:hidden;
+}
+#passage[open] {display:flex; flex-direction:column}
+#passage::backdrop {background:#23190f70}
+.paper-head {padding:.66rem 1.15rem .66rem 1.5rem; border-bottom:1px solid var(--line); justify-content:space-between}
+.paper-head h2 {font-size:1.33rem; line-height:1.4}
+#passage-close {font:normal 1.6rem var(--ui)!important; min-height:44px; min-width:44px; color:var(--meta)}
+.paper-body {padding:.2rem 1.5rem 1.45rem; min-height:0; overflow:auto; overscroll-behavior:contain}
+#note-source .note-excerpt {margin:1rem 0 1.35rem}
+#passage .note-editor textarea {min-height:4.3rem; max-height:24vh}
+#line-notes:not(:empty) {border-top:1px solid var(--line); margin-top:1.25rem}
+@media(max-width:740px) {
+  .reader-actions,#comments {width:88%}
+  .reader-actions {margin-top:.8em; padding-bottom:.8em; gap:.18rem .9rem}
+  .reader-actions + .preface {margin-top:1.3em}
+  .reader-actions :is(button,a) {gap:.32rem; font-size:.875rem}
+  .reader-actions #heart {padding:.2rem .72rem; min-height:40px}
+  .note-tip {flex-basis:100%; text-align:left; margin-top:.16rem; font-size:.84rem}
+  #comments {padding-top:1.55em}
+  .paper-input {padding:.7rem .85rem}
+  .notes-heading {margin-bottom:.85em}
+  .notes-heading h2 {font-size:1.4rem}
+  .notes-heading button {gap:.25rem}
+  .note-send {gap:.41rem}
+  :is(#passage,#comments) .note-editor input {flex:1 1 6rem}
+  :is(#passage,#comments) .note-editor button[type=submit] {padding:.48rem .95rem}
+  :is(#passage,#comments) .char-count {font-size:.78rem}
+  .paper-head {padding:.4rem .65rem .4rem 1rem}
+  .paper-body {padding:.12rem .95rem calc(1.1rem + env(safe-area-inset-bottom))}
+  #passage {max-height:90vh; max-height:90dvh; width:min(94vw,36rem)}
+  .note-ref {gap:.18rem .6rem}
+  .note-excerpt {padding-left:.65rem}
+  .note-by {column-gap:.65rem}
+}
+@media(max-width:600px) {
+  .reader-actions {justify-content:space-between; column-gap:.6rem}
+  .notes-filters {column-gap:1rem}
+  #read .margin-note {font-size:.73rem; width:6vw}
+  #read .margin-note::before {padding:0 .12em; min-width:1.45em}
+}
+@media(max-width:380px) {
+  .reader-actions {column-gap:.32rem}
+  .reader-actions :is(button,a) {gap:.22rem}
+  .reader-actions #heart {padding-inline:.45rem}
+  .reader-actions .read-count svg {display:none}
+  .notes-heading h2 {font-size:1.25rem}
+}
+@media(max-width:480px) {
+  .reader-actions.long-counts :is(#heart,.notes-link,.read-count) {
+    display:inline-grid; grid-template-columns:auto auto; row-gap:.06rem;
+    padding-block:.25rem; justify-items:center; line-height:1.25;
+  }
+  .reader-actions.long-counts .read-count svg {display:block}
+  .reader-actions.long-counts [data-total] {
+    grid-column:1/-1; font-weight:600; font-size:.94rem; font-variant-numeric:tabular-nums;
+  }
+  .reader-actions.long-counts .note-tip {margin-top:.5rem}
+}
+@media(pointer:coarse),(max-width:640px) {
+  #quote-action {left:50%!important; top:auto!important; transform:translateX(-50%); bottom:calc(1.65rem + env(safe-area-inset-bottom))}
+}
+@media print {
+  .reader-actions,#comments,#passage,#quote-action,.reader-toast,#read .margin-note {display:none!important}
+  #read .reader-ink {border:0}
+}

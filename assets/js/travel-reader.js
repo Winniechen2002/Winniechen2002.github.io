@@ -10,6 +10,7 @@
   const chapters = entries.map(a => byId(a.hash.slice(1)));
   const language = document.querySelector('.language-switch');
   const active = byId('active');
+  const story = byId('read');
   const issue = active.textContent;
   let index = 0;
   let current = -2;
@@ -60,12 +61,16 @@
   }));
 
   function updateReadingPosition() {
-    const full = document.documentElement.scrollHeight - window.innerHeight;
+    // The length of the conversation should never change reading progress.
+    const full = story.getBoundingClientRect().bottom + window.scrollY - window.innerHeight;
     const fraction = full > 0 ? Math.max(0, Math.min(1, window.scrollY / full)) : 0;
     byId('progress').style.transform = 'scaleX(' + fraction + ')';
+    const atBottom = document.documentElement.scrollHeight - innerHeight - window.scrollY < 3;
     let n = -1;
     chapters.forEach((chapter, i) => {
-      if (chapter.getBoundingClientRect().top <= Math.max(innerHeight * .32, 90)) n = i;
+      if (!chapter || chapter.hidden) return;
+      const top = chapter.getBoundingClientRect().top;
+      if (top <= Math.max(innerHeight * .32, 90) || (chapter.id === 'comments' && atBottom)) n = i;
     });
     if (n === current) return;
     current = n;

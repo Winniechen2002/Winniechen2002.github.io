@@ -56,10 +56,12 @@ chapters:
         {% for chapter in page.chapters %}
         <a href="#{{ chapter.id }}"><i>{{ chapter.ordinal }}</i><span>{{ chapter.title | escape }}</span></a>
         {% endfor %}
+        <a href="#comments" id="toc-comments" hidden><i aria-hidden="true">✎</i><span>Reader comments</span></a>
       </nav></details></div>
 </header>
 <main id="read" tabindex="-1"><header class="book-title"><div class="hero"><button class="photo" style="--ratio:1.68696" data-title="A gull at dusk" aria-label="Enlarge photo, A gull at dusk" aria-haspopup="dialog"><img width="1552" height="920" alt="A gull banks across a sliver of sky above the rooftops on the left. Sunset has turned the houses gold, with blue waves and the beach below." fetchpriority="high" src="{{ '/assets/blog/sydney/gull.jpg' | relative_url }}"></button><div class="type"><div class="folio">SYDNEY · DEC 2026</div><h1>{{ page.title | escape }}</h1><div class="credit">{{ page.author }} · Written in December</div></div></div>
 </header>
+{% include reader-actions.html %}
 
 <section class="preface" id="preface" aria-labelledby="preface-heading">
   <h2 id="preface-heading">About This Travelogue</h2>
@@ -819,6 +821,7 @@ chapters:
 </section>
 </article>
 </main>
+{% include reader-comments.html %}
 <footer>
   <a href="{{ '/blog/travel/' | relative_url }}">← Travel</a>
   <span>Sydney Stories · The End</span>

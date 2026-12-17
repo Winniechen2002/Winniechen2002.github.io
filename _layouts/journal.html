@@ -34,6 +34,8 @@
   {% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/travel-reader.css' | relative_url }}">
   <script defer src="{{ '/assets/js/travel-reader.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/css/reader-notes.css' | relative_url }}">
+  <script defer id="notes-client" data-endpoint="https://winniechen-sydney-notes.shinyball128.chatgpt.site/api/reader" src="{{ '/assets/js/reader-notes.js' | relative_url }}"></script>
   {% else %}
   <link rel="stylesheet" href="{{ '/assets/css/personal.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/css/journal.css' | relative_url }}">

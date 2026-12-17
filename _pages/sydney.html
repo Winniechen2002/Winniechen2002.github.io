@@ -58,10 +58,12 @@ chapters:
         {% for chapter in page.chapters %}
         <a href="#{{ chapter.id }}"><i>{{ chapter.ordinal }}</i><span>{{ chapter.title | escape }}</span></a>
         {% endfor %}
+        <a href="#comments" id="toc-comments" hidden><i aria-hidden="true">✎</i><span>读者留言</span></a>
       </nav></details></div>
 </header>
 <main id="read" tabindex="-1"><header class="book-title"><div class="hero"><button class="photo" style="--ratio:1.68696" data-title="海鸥与暮光" aria-label="放大查看海鸥与暮光" aria-haspopup="dialog"><img width="1552" height="920" alt="一只海鸥斜展双翅，刚好掠过左边屋顶上方的一小片天空。房子被夕阳照成金色，下面是蓝色的海浪和沙滩。" fetchpriority="high" src="{{ '/assets/blog/sydney/gull.jpg' | relative_url }}"></button><div class="type"><div class="folio">SYDNEY　·　DEC 2026</div><h1>{{ page.title | escape }}</h1><div class="credit">{{ page.author }}　写于十二月</div></div></div>
 </header>
+{% include reader-actions.html %}
 
 <section class="preface" id="preface" aria-labelledby="preface-heading">
   <h2 id="preface-heading">关于这篇游记</h2>
@@ -821,6 +823,7 @@ chapters:
 </section>
 </article>
 </main>
+{% include reader-comments.html %}
 <footer>
   <a href="{{ '/blog/travel/' | relative_url }}">← 游记</a>
   <span>悉尼小故事　·　完</span>

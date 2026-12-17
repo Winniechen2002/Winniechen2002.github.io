@@ -1,0 +1,18 @@
+{% assign english_reader = false %}{% if page.lang == 'en' %}{% assign english_reader = true %}{% endif %}
+<div class="reader-actions" id="reader-actions" hidden>
+  <button id="heart" type="button" aria-pressed="false" disabled>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.7 5.9a5.5 5.5 0 0 0-7.8 0l-.9.9-.9-.9a5.52 5.52 0 0 0-7.8 7.8L12 22l8.7-8.3a5.5 5.5 0 0 0 0-7.8Z"/></svg>
+    <span id="heart-label">{% if english_reader %}Like{% else %}点赞{% endif %}</span> <span data-total="likes">–</span>
+  </button>
+  <a href="#comments" class="notes-link">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 17h-9l-6 4v-4H4a1.5 1.5 0 0 1-1.5-1.5v-10A1.5 1.5 0 0 1 4 4Z"/><path d="M7 9h10m-10 4h6"/></svg>
+    {% if english_reader %}Comments{% else %}留言{% endif %} <span data-total="count">–</span>
+  </a>
+  <button class="read-count" id="read-count" type="button" aria-expanded="false" aria-controls="count-detail">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7S18.5 19 12 19 1.5 12 1.5 12Z"/><circle cx="12" cy="12" r="3.2"/></svg>
+    {% if english_reader %}Views{% else %}浏览{% endif %} <span data-total="views">–</span>
+  </button>
+  <div id="count-detail" hidden>{% if english_reader %}Both editions share one count. Views are counted once per browser every 30 minutes, starting 18 December 2026.{% else %}自 2026 年 12 月 18 日起统计。中英文共用浏览量，同一浏览器 30 分钟内只计一次。{% endif %}</div>
+  <div class="note-tip">{% if english_reader %}<span>Select a passage</span> to comment{% else %}<span>选中一段文字</span>即可划线评论{% endif %}</div>
+  <div class="notes-connection" role="status" hidden><span></span> <button type="button" data-reload>{% if english_reader %}Retry{% else %}重试{% endif %}</button></div>
+</div>

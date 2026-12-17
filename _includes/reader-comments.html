@@ -1,0 +1,41 @@
+{% assign english_reader = false %}{% if page.lang == 'en' %}{% assign english_reader = true %}{% endif %}
+<section id="comments" aria-labelledby="comments-title" tabindex="-1" hidden>
+  <div class="notes-heading">
+    <h2 id="comments-title">{% if english_reader %}Reader comments{% else %}读者留言{% endif %} <small data-total="count">–</small></h2>
+    <button type="button" data-reload><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.4 6.7M20 4v7h-7"/></svg>{% if english_reader %}Refresh{% else %}刷新{% endif %}</button>
+  </div>
+  <div id="end-compose"></div>
+  <div class="notes-connection" role="status" hidden><span></span> <button type="button" data-reload>{% if english_reader %}Retry{% else %}重试{% endif %}</button></div>
+  <div class="notes-filters" role="group" aria-label="{% if english_reader %}Filter comments{% else %}筛选留言{% endif %}" hidden>
+    <button type="button" data-filter="all" aria-pressed="true">{% if english_reader %}All{% else %}全部{% endif %}</button>
+    <button type="button" data-filter="story" aria-pressed="false">{% if english_reader %}Whole story{% else %}全文留言{% endif %}</button>
+    <button type="button" data-filter="line" aria-pressed="false">{% if english_reader %}Passages{% else %}划线评论{% endif %}</button>
+  </div>
+  <div id="end-notes" class="note-list"></div>
+  <button type="button" id="more-notes" hidden>{% if english_reader %}Show more{% else %}查看更多留言{% endif %}</button>
+</section>
+<button type="button" id="quote-action" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15 12-12 5 5-12 12-6 1zM13 6l5 5M3 21h18"/></svg>{% if english_reader %}Comment{% else %}划线评论{% endif %}</button>
+<dialog id="passage" aria-labelledby="passage-title">
+  <div class="paper-head"><h2 id="passage-title">{% if english_reader %}Passage notes{% else %}划线评论{% endif %}</h2><button type="button" id="passage-close" aria-label="{% if english_reader %}Close{% else %}关闭{% endif %}">×</button></div>
+  <div class="paper-body">
+    <div id="note-source"></div>
+    <div id="line-compose"></div>
+    <div id="line-notes" class="note-list"></div>
+  </div>
+</dialog>
+<template id="comment-form">
+  <form class="note-editor">
+    <div class="paper-input">
+      <textarea name="body" rows="3" maxlength="1000" required aria-label="{% if english_reader %}Comment{% else %}评论内容{% endif %}" placeholder="{% if english_reader %}Which part stayed with you?{% else %}读到这里，哪一幕还留在你脑海里？{% endif %}"></textarea>
+      <div class="note-send">
+        <input name="nickname" type="text" required maxlength="24" autocomplete="off" aria-label="{% if english_reader %}Nickname{% else %}昵称{% endif %}" placeholder="{% if english_reader %}Your nickname{% else %}你的昵称{% endif %}">
+        <span class="char-count" aria-hidden="true"></span>
+        <button type="submit">{% if english_reader %}Post{% else %}发表留言{% endif %}</button>
+      </div>
+    </div>
+    <div class="note-privacy">{% if english_reader %}No sign-in. Your nickname and comment are public in both editions.{% else %}无需登录。昵称和留言在中英文版中公开可见。{% endif %}</div>
+    <div class="note-result" role="status" hidden></div>
+  </form>
+</template>
+<div class="reader-toast" role="status" hidden></div>
+<noscript>{% if english_reader %}Enable JavaScript to like or comment on this story.{% else %}请启用 JavaScript 以点赞和留言。{% endif %}</noscript>
