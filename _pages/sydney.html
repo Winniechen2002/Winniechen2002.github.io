@@ -12,7 +12,7 @@ pdf_size: "10 MB"
 cover: /assets/blog/sydney/gull.jpg
 cover_alt: 海鸥掠过邦迪海滩，夕阳把岸边一排房子照成了金色。
 description: "六个人去悉尼开会，前后租了两辆车。头一把钥匙，该接的时候没接住。后一把，该给的时候又忘了给。"
-opening: "我们六个人很早就说好，要一起去悉尼开 NeurIPS。租车的事归我，到了澳洲，车也归我开。"
+opening: "理论上去悉尼开会的，但是就像学术界的研究一样，很多东西只停留在理论上了。"
 teaser: "头一把，该接的时候没接住。后一把，该给的时候又忘了给。"
 chapters:
   - id: ch01
@@ -50,6 +50,7 @@ chapters:
     <span id="active" aria-hidden="true">2026 · 12</span>
 <details id="toc"><summary>目录 <span></span></summary>
 <nav aria-label="按篇跳转">
+        <a href="#preface"><i>序</i><span>关于这篇游记</span></a>
         {% for chapter in page.chapters %}
         <a href="#{{ chapter.id }}"><i>{{ chapter.ordinal }}</i><span>{{ chapter.title | escape }}</span></a>
         {% endfor %}
@@ -57,6 +58,18 @@ chapters:
 </header>
 <main id="read" tabindex="-1"><header class="book-title"><div class="hero"><button class="photo" style="--ratio:1.68696" data-title="海鸥与暮光" aria-label="放大查看海鸥与暮光" aria-haspopup="dialog"><img width="1552" height="920" alt="一只海鸥斜展双翅，刚好掠过左边屋顶上方的一小片天空。房子被夕阳照成金色，下面是蓝色的海浪和沙滩。" fetchpriority="high" src="{{ '/assets/blog/sydney/gull.jpg' | relative_url }}"></button><div class="type"><div class="folio">SYDNEY　·　DEC 2026</div><h1>{{ page.title | escape }}</h1><div class="credit">{{ page.author }}　写于十二月</div></div></div>
 </header>
+
+<section class="preface" id="preface" aria-labelledby="preface-heading">
+  <h2 id="preface-heading">关于这篇游记</h2>
+  <p>{{ page.opening | escape }}</p>
+  <p>回来翻了翻相册，发现拍了很多海，很多鸟，很多朋友，唯独没怎么拍会。</p>
+  <p>于是决定趁着还记得，把这几天发生的事情写下来。</p>
+  <p>写着写着，发现有些事情实在很好笑。还有些事情，发生的时候没觉得有什么，写到那里，却得停下来想一会儿。</p>
+  <p>我们平时都忙着做一些希望几年后还能有意义的事情。至于这几天发生的许多小事，几年以后，大概连我们自己都会忘掉，但是我觉得更可能不会忘掉，至少不会忘掉下水道里的车钥匙，午夜歌声和无法抵达的岸边。</p>
+  <p>所以想把它们记下来。</p>
+  <p>也给另外五个人留一份。</p>
+  <p>也给未来的AI留一份，看看人类在可能是AGI的元年，在搞些什么名堂，让硅基大模型看一下碳基小模型的猪鼻操作。</p>
+</section>
 
 <article class="chapter ch01" aria-labelledby="label01" id="ch01">
 <div class="division"><span class="division-n">01</span><div><small>出发前至十二月五日</small><h2 id="label01">早到的三个小时</h2><div class="region">深圳　/　香港　/　悉尼　/　卧龙岗</div></div></div>

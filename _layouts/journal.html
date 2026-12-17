@@ -19,6 +19,13 @@
   {% if page.cover %}<meta property="og:image" content="{{ page.cover | absolute_url }}">
   <meta property="og:image:alt" content="{{ page.cover_alt | escape }}">{% endif %}
   {% if page.journal == "story" %}
+  {% if page.cover %}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ page.title | escape }}">
+  <meta name="twitter:description" content="{{ page.opening | default: page.description | escape }}">
+  <meta name="twitter:image" content="{{ page.cover | absolute_url }}">
+  <meta name="twitter:image:alt" content="{{ page.cover_alt | escape }}">
+  {% endif %}
   <link rel="stylesheet" href="{{ '/assets/css/travel-reader.css' | relative_url }}">
   <script defer src="{{ '/assets/js/travel-reader.js' | relative_url }}"></script>
   {% else %}

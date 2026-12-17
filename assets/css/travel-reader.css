@@ -52,6 +52,11 @@ h1 {font:500 clamp(38px,4.55vw,66px)/1.4 var(--display); letter-spacing:.055em; 
 .folio {font:13px/1.5 Georgia,serif; letter-spacing:.24em; margin-bottom:16px}
 .credit {font:15px/1.5 var(--ui); letter-spacing:.1em}
 
+.preface {width:87%; max-width:37em; margin:2.6em auto 0; padding-bottom:2.1em; border-bottom:1px solid var(--line)}
+.preface h2 {display:flex; align-items:center; gap:16px; font:500 28px/1.5 var(--display); letter-spacing:.06em; margin:0 0 .85em}
+.preface h2::before {content:""; width:32px; height:1px; background:var(--clay)}
+.preface p:last-child {margin-bottom:0}
+
 .chapter {width:87%; max-width:37em; margin:0 auto 1em; padding:0 0 2.2em; scroll-margin-top:-10px}
 .division {display:flex; align-items:center; gap:26px; padding:2.6em 0 2.1em; border-top:1px solid var(--line)}
 .division-n {font:italic clamp(48px,5.2vw,74px)/1 Georgia,serif; color:var(--clay); letter-spacing:-.06em}
@@ -123,6 +128,8 @@ body:has(dialog[open]) {overflow:hidden}
   .folio {font-size:10.5px; margin-bottom:11px}
   .credit {font-size:12px}
   body {font-size:17.5px; line-height:1.94}
+  .preface {width:88%; margin-top:1.75em; padding-bottom:1.55em}
+  .preface h2 {font-size:23px; gap:12px}
   .chapter {width:88%; padding-bottom:1.25em}
   .division {padding:1.75em 0; gap:18px}
   .division-n {font-size:45px}
@@ -160,13 +167,13 @@ body:has(dialog[open]) {overflow:hidden}
   #progress,.book-bar,dialog,footer,.open-clip {display:none!important}
   html {scrollbar-gutter:auto}
   body {font-size:11pt; line-height:1.65; background:white; color:#18140f}
-  main,.chapter {width:100%; max-width:none}
+  main,.preface,.chapter {width:100%; max-width:none}
   .chapter+.chapter {break-before:page}
   section {margin:1.5em auto}
   .hero {width:100%; print-color-adjust:exact; -webkit-print-color-adjust:exact}
   .hero .photo {height:260px}
   h1 {font-size:33pt}
-  .division,h3 {break-after:avoid}
+  .preface h2,.division,h3 {break-after:avoid}
   .division {padding:5mm 0}
   .division h2 {font-size:25pt}
   h3 {font-size:18pt}
